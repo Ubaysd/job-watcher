@@ -33,6 +33,7 @@
    "4480399949",
    "4480517867",
    "4483125324",
+   "4484939644",
    "4485558708",
    "4485572157",
    "4486252464",
@@ -100,7 +101,9 @@
    "4494239385",
    "4494239542",
    "4494257377",
+   "4494263492",
    "4494264182",
+   "4494268107",
    "4494423807",
    "4494464343",
    "4494637034",
@@ -4082,6 +4085,7 @@
    "/job/New-York---New-York/Senior-Director--Strategy---Business-Operations_JR366841",
    "/job/New-Zealand---Auckland/Account-Executive---Data---Analytics_JR369713",
    "/job/New-Zealand---Auckland/Account-Executive_JR368741",
+   "/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074",
    "/job/Norway---Oslo/Forward-Deployed-Engineer_JR349221-1",
    "/job/Peru---Remote/Customer-Success-Manager_JR368812",
    "/job/Poland---Warsaw/Deployment-Strategist---Polish-Speaking_JR355426",
@@ -4307,7 +4311,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4498,5 +4502,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1795905775.5256145
+ "last_linkedin": 1795909375.7908676
 }
