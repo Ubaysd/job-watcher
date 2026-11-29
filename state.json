@@ -104,6 +104,8 @@
    "4494263492",
    "4494264182",
    "4494268107",
+   "4494276320",
+   "4494284043",
    "4494423807",
    "4494464343",
    "4494637034",
@@ -1175,6 +1177,7 @@
    "351714",
    "351715",
    "351716",
+   "351718",
    "351719",
    "351720",
    "351723",
@@ -3486,6 +3489,7 @@
    "/job/Cambridge-MA/Associate-Director-of-Patient-Experience-Marketing--LSD-Rare-Disease_R2879144",
    "/job/Cambridge-MA/Content-Operations-Lead_R2878465-1",
    "/job/Cambridge-MA/Director--Patient-Support-Services--Hemophilia_R2879298-1",
+   "/job/Cambridge-MA/Global-Marketing-Manager--Frexalimab-MS_R2879281",
    "/job/Cambridge-MA/HEVA--HEOR--Business-Partner_R2861221-1",
    "/job/Cambridge-MA/Oncology-Zone-Development-Manager-East_R2877405-1",
    "/job/Cambridge-MA/Principal-Embedded-Engineer_R2876157-1",
@@ -4321,7 +4325,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4423,6 +4427,7 @@
   "free work product owner data h f",
   "free work product owner ia h f",
   "free work product owner product manager informatique tech cloud & container it freelance",
+  "free work release train engineer rte senior safe transformation si iard niort 79 it freelance",
   "free work sap s 4hana solution owner project manager informatique lob sales toulouse it freelance",
   "gitlab ai transformation owner cro",
   "gitlab manager sox pmo business process",
@@ -4512,5 +4517,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1795927517.5385964
+ "last_linkedin": 1795931117.3713613
 }
