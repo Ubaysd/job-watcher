@@ -4126,6 +4126,7 @@
    "/job/New-York---New-York/Senior-Director--Strategy---Business-Operations_JR366841",
    "/job/New-Zealand---Auckland/Account-Executive---Data---Analytics_JR369713",
    "/job/New-Zealand---Auckland/Account-Executive_JR368741",
+   "/job/New-Zealand---Auckland/Territory-Account-Executive_JR369403",
    "/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074",
    "/job/Norway---Oslo/Forward-Deployed-Engineer_JR349221-1",
    "/job/Peru---Remote/Customer-Success-Manager_JR368812",
@@ -4389,7 +4390,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "error",
+  "Societe Generale": "ok",
   "Amundi": "ok"
  },
  "alerted": [
