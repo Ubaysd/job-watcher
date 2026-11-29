@@ -16,6 +16,7 @@
    "4440469037",
    "4443397170",
    "4443506785",
+   "4444397703",
    "4448765026",
    "4450768585",
    "4458047757",
@@ -4344,7 +4345,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4492,6 +4493,7 @@
   "salesforce senior program manager m&a recruiting",
   "salesforce senior project manager professional services",
   "salesforce transformation & strategic programs senior manager customer success",
+  "sap client delivery manager sovereign cloud delivery f h",
   "societe assistant analyst risques de credit & product owner",
   "societe assistant product owner content supply chain",
   "stripe ai transformation lead marketing",
@@ -4540,5 +4542,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1795974725.5800397
+ "last_linkedin": 1795978326.0049264
 }
