@@ -108,6 +108,7 @@
    "4494268107",
    "4494276320",
    "4494284043",
+   "4494286306",
    "4494423807",
    "4494464343",
    "4494637034",
@@ -3684,6 +3685,7 @@
    "/job/Waterford/Manufacturing-Operations-Team-Member_R2871080",
    "/job/Waterford/Process-Engineer--Inspection--Device-Assembly--Packaging-_R2876069",
    "/job/Waterford/Quality-Control-Laboratory-Intern_R2874379",
+   "/job/Wuhan/--_R2880677",
    "/job/Yancheng/District-Manager_R2877276",
    "/job/Zeralda/Oprateur-de-production_R2877453-1",
    "/job/Zeralda/Production-Operator_R2878519-1",
@@ -4332,7 +4334,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4431,6 +4433,7 @@
   "free work delivery manager chef de projet senior h f",
   "free work product manager chef de projet digital omnicanal h f",
   "free work product manager h f orleans",
+  "free work product manager informatique technique informatique cloud kubernetes h f it freelance",
   "free work product owner data h f",
   "free work product owner ia h f",
   "free work product owner product manager informatique tech cloud & container it freelance",
@@ -4524,5 +4527,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1795952845.6874254
+ "last_linkedin": 1795956567.900209
 }
