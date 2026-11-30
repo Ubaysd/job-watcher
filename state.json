@@ -46,6 +46,7 @@
    "4479856226",
    "4480399949",
    "4480517867",
+   "4480999386",
    "4483125324",
    "4484939644",
    "4485558708",
@@ -85,6 +86,8 @@
    "4493416182",
    "4493433680",
    "4493436670",
+   "4493440453",
+   "4493441435",
    "4493446312",
    "4493455225",
    "4493467327",
@@ -132,6 +135,7 @@
    "4494464343",
    "4494501536",
    "4494546736",
+   "4494550942",
    "4494555396",
    "4494637034",
    "4494681644",
@@ -171,6 +175,7 @@
    "4495879747",
    "4495978873",
    "4495985602",
+   "4495996988",
    "4496002322",
    "4496023261",
    "4496040455",
@@ -178,7 +183,8 @@
    "4496054498",
    "4496059838",
    "4496076181",
-   "4496088781"
+   "4496088781",
+   "4496215141"
   ],
   "Datadog": [
    "1497543",
@@ -907,6 +913,7 @@
    "343229",
    "343237",
    "343254",
+   "343595",
    "343830",
    "343890",
    "343891",
@@ -984,6 +991,7 @@
    "349194",
    "349235",
    "349321",
+   "349365",
    "349588",
    "349590",
    "349595",
@@ -1383,7 +1391,9 @@
    "351898",
    "351899",
    "351907",
-   "351916"
+   "351916",
+   "351930",
+   "351931"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -3890,6 +3900,7 @@
    "/job/St-Louis-MO/Medical-Science-Liaison---Vaccines--MO--IA--KS--NE--AR-_R2878481-1",
    "/job/St-Louis-MO/US-Transplantation-Medical-Scientific-Liaisone-Liaison--MSL-_R2878644",
    "/job/Stockholm/Customer-Experience-Specialist--CES----RD-RBD---Sweden---Norway_R2874882",
+   "/job/Stockholm/Regulatory-Affairs-Student-Worker_R2881145",
    "/job/Suzhou-Jiangsu/Medical-Information-Communication-Repres_R2880128",
    "/job/Swiftwater-PA/DS-PCU-Specialist--Quality-Systems_R2877205",
    "/job/Swiftwater-PA/Production-Technician_R2872194",
@@ -4730,8 +4741,10 @@
   "amundi senior project manager m f",
   "assurances cheffe chef de produit f h assurances collectives",
   "axa product owner",
+  "axa xdr product owner",
   "back senior product manager qualification & self service customer care",
   "bain director strategy & transformation etf",
+  "banque product manager sirh h f",
   "bpce chef de projet organisation et transformation f h",
   "bpce chef de projet si h f securite financiere",
   "bpifrance product owner cash management",
@@ -4742,6 +4755,7 @@
   "credit chef de projet business process management bpm h f",
   "credit chef de projet data ia h f",
   "credit chef de projet experience client bancaire h f",
+  "credit chef de projet moa marches financiers h f",
   "credit chef de projet senior pole utilisateurs assurances h f",
   "credit chef de projets moa product owner h f",
   "credit cheffe chef de projet f h po digital epargne financiere",
@@ -4835,6 +4849,7 @@
   "salesforce senior technical program manager digital enterprise technology",
   "salesforce transformation & strategic programs senior manager customer success",
   "sap client delivery manager sovereign cloud delivery f h",
+  "schneider digital & technical product manager energy experience & feature",
   "societe assistant analyst risques de credit & product owner",
   "societe assistant product owner content supply chain",
   "stripe ai transformation lead marketing",
@@ -4884,5 +4899,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796065231.7201755
+ "last_linkedin": 1796068959.3761146
 }
