@@ -1305,6 +1305,7 @@
    "43058e44-cfe8-47de-b926-1af11d9e477a",
    "47e64e26-220b-4fd2-ac55-140734f93b2e",
    "4eae9120-4e70-4e32-89f3-1919e43a31ac",
+   "561efbc5-8b5f-4661-afe1-19f031a5a0d6",
    "564fe0bf-ab01-40b3-8323-59c443c6e449",
    "58d4fb08-b9c6-43fb-9a0c-f12dfc04fdfa",
    "5acea438-a2f1-44cf-80ad-9cf0ce8caef9",
@@ -1329,6 +1330,7 @@
    "97b9ebb1-a2f3-4e83-9ca0-d29374edd653",
    "9ac94177-40df-41f9-84cf-4380004f1bf6",
    "a1ba63e9-e5f7-46f5-950f-df129b012418",
+   "ad661aca-d7bc-47a9-9bcb-e9d772ef6ee9",
    "ae7a4686-876e-4f79-ba0e-b599b591ff3f",
    "b0a4a287-6cb9-4379-9371-c652f5dce50d",
    "b0c1c3dd-19a9-4112-bb3f-8f2ff68218d5",
@@ -3569,6 +3571,7 @@
    "/job/Cambridge-MA/US-Medical-Director--Rhinology--Gastroenterology--Allergy_R2878775-1",
    "/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-Commercial-Graduate-Program-Associate--Specialty-Care--Cambridge--MA_R2870191",
    "/job/Chengdu/Regional-Qualification-Expert_R2880096",
+   "/job/Chengdu/Vx-Principal-Scientific-Data-Analyst-Chengdu_R2880811",
    "/job/City-of-Singapore/Associate-Engineer_R2857626-1",
    "/job/City-of-Singapore/Head-of-Engineering---Projects--Modulus-_R2867698",
    "/job/City-of-Singapore/MES-Engineer-Specialist_R2876901",
@@ -4303,6 +4306,7 @@
    "https://jobs.amundi.com/offre-de-emploi/emploi-responsable-de-projets-immobiliers-h-f_112822.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-responsable-maintenance-applicative-transformation-h-f_116917.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-sales-manager-third-parties-distribution-m-w-d_117768.aspx",
+   "https://jobs.amundi.com/offre-de-emploi/emploi-senior-equity-analyst-us-tech-sector-m-f_117856.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-senior-project-manager-m-f_99916.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-senior-software-architect-m-f-d-m-f_100828.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-solution-architect-m-f-d-_100324.aspx",
@@ -4575,6 +4579,7 @@
   "pwc chef de projet it product owner financial services f h",
   "pwc consultant experimente en transformation digitale services publics f h",
   "qonto finance transformation project manager",
+  "qonto staff product manager fincrime",
   "qonto staff product manager loans",
   "qonto strategic project manager italy",
   "qonto strategic project manager strategic planning & insights",
@@ -4632,5 +4637,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796028979.0144184
+ "last_linkedin": 1796032700.3676949
 }
