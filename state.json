@@ -845,6 +845,7 @@
    "8949468002",
    "8949667002",
    "8950027002",
+   "8950620002",
    "8950794002",
    "8950909002",
    "8954207002",
@@ -874,6 +875,7 @@
    "337418",
    "337422",
    "338136",
+   "338763",
    "339929",
    "340270",
    "340271",
@@ -4195,6 +4197,7 @@
    "/job/California---San-Francisco/Director--Product-Marketing--Field-Service-Portfolio-_JR368454",
    "/job/California---San-Francisco/Event-Broadcast-Specialist_JR367654",
    "/job/California---San-Francisco/Event-Marketing-Enablement-Manager_JR368838",
+   "/job/California---San-Francisco/Event-Program-Manager_JR369643",
    "/job/California---San-Francisco/Executive-Communications--Senior-Manager_JR368402",
    "/job/California---San-Francisco/Experience-Design-Architect--Experience-Strategy---Studio_JR368968",
    "/job/California---San-Francisco/Field-Marketing-Manager_JR368241",
@@ -4785,6 +4788,7 @@
   "qonto strategic project manager italy",
   "qonto strategic project manager strategic planning & insights",
   "salesforce deployment strategist",
+  "salesforce event program manager",
   "salesforce life sciences program manager",
   "salesforce senior program manager m&a recruiting",
   "salesforce senior project manager professional services",
@@ -4840,5 +4844,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796058031.756533
+ "last_linkedin": 1796061631.7411249
 }
