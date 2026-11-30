@@ -4329,6 +4329,7 @@
    "/job/Illinois---Chicago/Senior-Solution-Architect-Solution-Consulting-Director--Field-Service-_JR364842-1",
    "/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619",
    "/job/Illinois---Chicago/Sr-Enterprise-Architect---Agentforce-for-Operations_JR365437",
+   "/job/Illinois---Chicago/Sr-Manager-Technology-Risk-and-Controls_JR368658",
    "/job/Illinois---Chicago/Systems-Engineer--Marketing-Cloud-Engagement_JR362608",
    "/job/Illinois---Remote/Senior-Experience-Architect--Professional-Services-_JR361440-1",
    "/job/India---Bangalore---Remote/Customer-Success-Manager--Manager_JR363721",
@@ -4691,7 +4692,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4907,5 +4908,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796068959.3761146
+ "last_linkedin": 1796072559.616261
 }
