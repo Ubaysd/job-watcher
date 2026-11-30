@@ -1383,6 +1383,7 @@
    "23a34bc9-61d6-4a0e-9455-68ba4aa94c49",
    "287a2ba1-c5f4-46bb-bf94-c0bb5451b6bb",
    "28840d7f-1fee-4dfa-a478-80b9dd91d011",
+   "2a0df6e3-f09f-4cef-b88e-56edc789c3d8",
    "2c0f9499-d42d-4b84-8ce3-ae5e5713f738",
    "2dc99c53-9cc7-4c3f-a682-1f79bfa38ce6",
    "2e09e54e-fc8a-4f61-9b19-36804d5413c6",
@@ -3659,6 +3660,7 @@
    "/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-Commercial-Graduate-Program-Associate--General-Medicines--Morristown--NJ_R2870195",
    "/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-Commercial-Graduate-Program-Associate--Vaccines--Morristown--NJ_R2870192",
    "/job/Nanjing/Medical-Senior-Medical-Science-Liaison---Nanjing_R2879974",
+   "/job/Nanning/--_R2880814",
    "/job/Naperville-IL/Area-Business-Manager---Allergy-Naperville--IL_R2879822",
    "/job/Nashville-TN/Area-Business-Manager---GI---GI-Nashville_R2880031",
    "/job/New-Delhi/Scientific-Sales-Executive_R2880524",
@@ -4460,7 +4462,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "ok",
+  "Societe Generale": "error",
   "Amundi": "ok"
  },
  "alerted": [
