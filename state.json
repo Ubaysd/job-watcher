@@ -956,6 +956,7 @@
    "348892",
    "348909",
    "348992",
+   "349015",
    "349064",
    "349110",
    "349130",
@@ -966,6 +967,7 @@
    "349180",
    "349183",
    "349194",
+   "349235",
    "349321",
    "349588",
    "349590",
@@ -4005,6 +4007,7 @@
    "/job/New-York-City-New-York/Director-Product-Management---Technical_R-291272",
    "/job/New-York-City-New-York/Regional-Director--Digital-Assets-Sales---Commercialization--North-America_R-293971",
    "/job/New-York-City-New-York/Regional-Manager--Digital-Assets-Sales---Commercialization--North-America_R-294343",
+   "/job/OFallon-Missouri/Director--Finance-Business-Partner_R-284497",
    "/job/OFallon-Missouri/Director--Software-Engineering_R-294386",
    "/job/OFallon-Missouri/Director--Technical-Program-Management_R-293051",
    "/job/OFallon-Missouri/Lead-Site-Reliability-Engineer--Big-Data-_R-294454",
@@ -4642,7 +4645,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "error",
+  "Societe Generale": "ok",
   "Amundi": "ok"
  },
  "alerted": [
