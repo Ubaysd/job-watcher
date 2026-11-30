@@ -1308,7 +1308,11 @@
    "351877",
    "351878",
    "351879",
-   "351880"
+   "351880",
+   "351887",
+   "351888",
+   "351889",
+   "351890"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -2979,6 +2983,7 @@
    "8401662",
    "8403659",
    "8404115",
+   "8404129",
    "8404131",
    "8404144",
    "8404667",
@@ -3250,6 +3255,7 @@
    "/job/Brasov-30-Hermann/Practicant-Logistica_JR10460472",
    "/job/Bratislava-Area/Field-Support-Engineer--m-f-d-_JR10403298-1",
    "/job/Bristol-Area/Airworthiness-Engineer_JR10461009",
+   "/job/Bristol-Area/Electrical-Design-Engineer_JR10459199",
    "/job/Bristol-Area/Filton-Plant-Production-Support-Placement--125-months-_JR10429924",
    "/job/Bristol-Area/Loads-and-Aeroelastics-Engineer_JR10410524-1",
    "/job/Broughton/Safety-Improvement-Project-Coordinator-Placement--125-months-_JR10430032",
@@ -4318,6 +4324,7 @@
    "/job/Singapore---Singapore/COMMISSION---Customer-Success-Manager_JR369226",
    "/job/Singapore---Singapore/Customer-Success-Manager--Malaysia_JR369227",
    "/job/Singapore---Singapore/Employee-Success-Process-and-Compliance-Lead_JR368050",
+   "/job/Spain---Madrid/AI-Builder--Emerging-Talent---Arabic-Market_JR359146",
    "/job/Spain---Madrid/AI-Builder--Emerging-Talent---Spanish-Market_JR360475-2",
    "/job/Spain---Madrid/Cloud-Account-Executive---Analytics_JR369604",
    "/job/Spain---Madrid/Forward-Deployed-Engineer---Voice_JR358253",
@@ -4746,5 +4753,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796047100.5648427
+ "last_linkedin": 1796050831.784293
 }
