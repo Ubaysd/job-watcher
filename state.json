@@ -1832,6 +1832,7 @@
    "6224256004",
    "6225658004",
    "6234808004",
+   "6250185004",
    "6251931004"
   ],
   "BlaBlaCar": [
@@ -3041,6 +3042,7 @@
    "529a1618-32b9-4619-b727-ae28ddf0dc61",
    "56ea6f2e-f20b-4e46-ab94-d3eb0a89482d",
    "5861816e-7ac4-4921-8e90-8e093707e27d",
+   "58b9221c-f938-4c9c-b462-0c3bb5d0f1a4",
    "5ddb2fa1-4494-48a9-84c0-b646da91edb8",
    "65d6caca-6d7c-4049-8256-a128e0e7249e",
    "66184cac-4d6c-46f6-868c-bac0c184fd22",
@@ -3302,6 +3304,7 @@
    "/job/Getafe/XMLNAME--MAIR-2026-2027---RFE-Architecture---Integration_JR10460065",
    "/job/Grand-Prairie-TX/Customer-Logistics---Aftermarket-Manager_JR10459853",
    "/job/Grand-Prairie-TX/DCR-Senior-Aircraft-Technician_JR10461485",
+   "/job/Grand-Prairie-TX/Quality-Inspector-B---Blade-Shop_JR10458717",
    "/job/Grand-Prairie-TX/Technical-Representative--Avionics---GOV--Remote_JR10457987",
    "/job/Grand-Prairie-TX/USCG-Key-Account-Customer-Support-Manager_JR10457254",
    "/job/Grapevine-TX/Material-Handler--Contract_JR10459056",
@@ -3854,6 +3857,7 @@
    "/job/Dubai-United-Arab-Emirates/Manager--Business-Development---Digital-Giant-Segment_R-291480-1",
    "/job/Dubai-United-Arab-Emirates/Senior-Managing-Consultant--Services-Business-Development--Mastercard-Direct-Services--MCDS--Segment_R-293454",
    "/job/Dublin-Ireland/Manager--Product-Management---Client-Data-Onboarding--BE-O_R-293039",
+   "/job/Dublin-Ireland/Senior-Software-Engineer_R-294528",
    "/job/Dublin-Ireland/Senior-Vulnerability-Analyst_R-281899",
    "/job/Dunstable-England-Vocalink/Senior-Network-Engineer_R-292178",
    "/job/Frankfurt-Germany/Director--SME-Specialist-Sales---Germany_R-280975",
@@ -4141,6 +4145,7 @@
    "/job/Georgia---Atlanta/Sr-Product-Marketing-Manager--GTM_JR353867",
    "/job/Georgia---Remote/Senior-Solution-Architect---Agentforce-Contact-Center_JR361888",
    "/job/Germany---Berlin/Specialist-Solution-Engineer_JR360423-1",
+   "/job/Germany---Munich/Account-Executive---Commercial-Business-Germany_JR369796",
    "/job/Germany---Munich/Account-Executive---New-Business-Mid-Market-Sales_JR369795",
    "/job/Germany---Munich/Architect--Database-Systems---Databasecom--Hyper_JR368945",
    "/job/Germany---Munich/Forward-Deployed-Engineer--Technical-Builder-_JR349383",
@@ -4552,7 +4557,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "error",
+  "Societe Generale": "ok",
   "Amundi": "ok"
  },
  "alerted": [
@@ -4720,5 +4725,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796043500.5516434
+ "last_linkedin": 1796047100.5648427
 }
