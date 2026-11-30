@@ -1274,7 +1274,12 @@
    "351803",
    "351804",
    "351808",
-   "351809"
+   "351809",
+   "351810",
+   "351811",
+   "351812",
+   "351814",
+   "351815"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -3392,6 +3397,7 @@
    "/job/Oxford/B13-Licensed-Engineer--Cyprus_JR10410024-1",
    "/job/Oxford/CAMO-Engineer_JR10459772",
    "/job/Oxford/Customer-Support-Manager_JR10441054",
+   "/job/Paris-Area/ARCHITECTE-D-EQUIPEMENTS-ELECTRONIQUES-DE-PUISSANCE--h-f-_JR10457287-1",
    "/job/Paris-Area/Airbus-Protect---Ingnieur-e--RAMS-Expriment-e---All-Gender-_JR10434595",
    "/job/Paris-Area/Airbus-Protect---Ingnieur-e--Risques-Industriels-Senior--All-Gender-_JR10400390",
    "/job/Paris-Area/Airbus-Protect---Ingnieure-Sret-Nuclaire---Infrastructures-critiques--all-gender-_JR10414550",
@@ -3399,6 +3405,7 @@
    "/job/Paris-Area/INGENIEUR-SURETE-DE-FONCTIONNEMENT---SURETE-NUCLEAIRE-DEFENSE---Expriment--H-F-_JR10294161-1",
    "/job/Paris-Area/Ingnieur-Radiation--ERPO-_JR10452705-1",
    "/job/Paris-Area/Ingnieur-e--banc-de-tests-et-validation-d-quipements-spatiaux--h-f-_JR10457210-1",
+   "/job/Paris-Area/Ingnieur-e--lectronique-analogique-puissance--h-f-_JR10457286-1",
    "/job/Paris-Area/Responsable--Appel-d-Offres-en-Soutien-Logistique-Intgr-Produit-Intgr_JR10448804",
    "/job/Paris-Area/STAGE-2027---Design-Graphique--h-f-_JR10444841",
    "/job/Paris-Area/STAGE-2027---Dploiement-et-intgration-de-la-solution-STYRIS-augments-par-l-IA--F-H-_JR10443910",
@@ -3824,6 +3831,7 @@
    "/job/Gurgaon-India/Manager--Data-Scientist_R-284573",
    "/job/Gurgaon-India/Manager--Product-Management---Resiliency-Operations--Stand-In---On-Demand-Decisioning-_R-289205",
    "/job/Gurgaon-India/Manager--Risk-Management_R-288513",
+   "/job/Gurgaon-India/Manager--Tax_R-291348",
    "/job/Gurgaon-India/Manager--Visual-Design_R-293140",
    "/job/Gurgaon-India/Senior-Analyst--Finance-Business-Partner_R-294283-1",
    "/job/Gurgaon-India/Senior-Analyst--Financial-Planning---Analysis_R-287054",
