@@ -3215,6 +3215,7 @@
    "dbf22fdf-5dd4-4a7e-9a2a-2438ca93790e",
    "ddcf0836-4443-4954-be31-7466be1eaff2",
    "e04833c0-9cff-4b5e-b217-91a3bcb57051",
+   "e06c4730-59e6-42d0-997c-1c51d863d33b",
    "e7b01c1e-4246-4f31-83ea-9219c8b22c83",
    "e86c76f2-b652-4953-919c-77e56e742f29",
    "ea20d13d-aedc-4d02-a4aa-b6d6b1400aed",
@@ -4542,7 +4543,8 @@
    "/job/Washington---Seattle/Event-Marketing-Communications-Manager_JR369363",
    "/job/Washington---Seattle/GTM-Strategy---Operations-Associate---Salesforce-Security-Practice_JR369213",
    "/job/Washington---Seattle/Manager--Technical-Community-Growth--MuleSoft---Agent-Fabric_JR368860",
-   "/job/Washington---Seattle/Senior-Program-Manager--M-A-Recruiting_JR368218"
+   "/job/Washington---Seattle/Senior-Program-Manager--M-A-Recruiting_JR368218",
+   "/job/Washington---Seattle/Strategic-Portfolio-Operations--Senior-Analyst_JR368711"
   ],
   "Societe Generale": [
    "https://careers.societegenerale.com/offres-d-emploi/analyste-reporting-reglementaire-fiscalite-operationnelle-h-f-26000N86-fr",
@@ -4707,7 +4709,7 @@
   "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
-  "Oracle": "ok",
+  "Oracle": "error",
   "Mistral AI": "error",
   "Qonto": "ok",
   "Alan": "ok",
