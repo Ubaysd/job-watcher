@@ -932,6 +932,7 @@
    "345583",
    "345595",
    "345664",
+   "345839",
    "345845",
    "345884",
    "345992",
@@ -4332,6 +4333,7 @@
    "/job/Illinois---Chicago/Commercial-Account-Executive--Tableau-AE_JR362171",
    "/job/Illinois---Chicago/Commercial-Account-Executive--Tableau-Specialist-AE_JR362178",
    "/job/Illinois---Chicago/Commercial-Enterprise-Account-Executive--Tableau-Analytics-AE---Retail--Consumer-Goods--and-Manufacturing_JR354555-1",
+   "/job/Illinois---Chicago/Escalation-Manager_JR367508-1",
    "/job/Illinois---Chicago/Global-Integrated-Campaigns-Analyst_JR369467",
    "/job/Illinois---Chicago/Lead-Solution-Engineer---Tableau--Healthcare---Life-Sciences--Strategic-Demo---Industry-Innovation-_JR367909",
    "/job/Illinois---Chicago/Product-Builder_JR368867",
@@ -4706,10 +4708,10 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
-  "Oracle": "error",
+  "Oracle": "ok",
   "Mistral AI": "error",
   "Qonto": "ok",
   "Alan": "ok",
@@ -4923,5 +4925,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796072559.616261
+ "last_linkedin": 1796076159.327105
 }
