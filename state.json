@@ -4205,6 +4205,7 @@
    "/job/Italy---Milan/Data360-Distinguished-FDE---Italian-Speaking_JR369734-1",
    "/job/Italy---Milan/FDE-Voice---Italy_JR366178",
    "/job/Italy---Milan/Lead-Forward-Deployed-Engineer_JR369730",
+   "/job/Italy---Rome/Lead-Deployment-Strategist--Italian-Speaking_JR369789",
    "/job/Italy---Rome/Strategic-Account-Executive-Public-Sector_JR368112-1",
    "/job/Japan---Tokyo/Customer-Success-Manager--Senior-Manager--Manufacturing-3-_JR365351",
    "/job/Japan---Tokyo/Customer-Success-Manager-Senior-Manager--BtoC-_JR369715",
@@ -4475,7 +4476,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4680,5 +4681,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796036301.0550358
+ "last_linkedin": 1796039900.5399241
 }
