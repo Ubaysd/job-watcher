@@ -137,6 +137,9 @@
    "4494546736",
    "4494550942",
    "4494555396",
+   "4494567856",
+   "4494579381",
+   "4494585097",
    "4494637034",
    "4494681644",
    "4494684899",
@@ -991,6 +994,7 @@
    "349180",
    "349183",
    "349194",
+   "349228",
    "349235",
    "349321",
    "349365",
@@ -4463,6 +4467,7 @@
    "/job/New-York---New-York/Salesforce-Ventures-Principal_JR368972-1",
    "/job/New-York---New-York/Senior-Director--Strategy---Business-Operations_JR366841",
    "/job/New-York---New-York/Solution-Engineer--Pre-Sales----All-Levels_JR317953",
+   "/job/New-York---New-York/Staff-Software-Engineer--Backend_JR369137-2",
    "/job/New-Zealand---Auckland/Account-Executive---Data---Analytics_JR369713",
    "/job/New-Zealand---Auckland/Account-Executive_JR368741",
    "/job/New-Zealand---Auckland/Territory-Account-Executive_JR369403",
@@ -4768,6 +4773,7 @@
   "amundi responsable maintenance applicative & transformation h f",
   "amundi senior project manager m f",
   "assurances cheffe chef de produit f h assurances collectives",
+  "auchan chef de produit mdd alimentaire f h",
   "axa product owner",
   "axa xdr product owner",
   "back senior product manager qualification & self service customer care",
@@ -4816,6 +4822,7 @@
   "free work chef de projet moe assurance epargne h f",
   "free work chef de projet product owner services connectes",
   "free work chef de projet sae h f",
+  "free work chef de projet si finance senior facturation electronique & tresorerie",
   "free work chef de projet spiritueux h f",
   "free work chef de projet technique electronique h f",
   "free work delivery manager chef de projet senior h f",
@@ -4829,6 +4836,7 @@
   "free work product owner product manager informatique tech cloud & container it freelance",
   "free work release train engineer rte senior safe transformation si iard niort 79 it freelance",
   "free work sap s 4hana solution owner project manager informatique lob sales toulouse it freelance",
+  "free work senior product owner data migration & transformation si it freelance",
   "gitlab ai transformation owner cro",
   "gitlab manager sox pmo business process",
   "gitlab principal technical program manager",
@@ -4928,5 +4936,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796076159.327105
+ "last_linkedin": 1796079759.7285616
 }
