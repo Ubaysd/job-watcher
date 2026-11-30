@@ -156,6 +156,7 @@
    "4495575501",
    "4495590309",
    "4495648636",
+   "4495689080",
    "4495832523",
    "4495879747",
    "4496002322",
@@ -4367,7 +4368,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4567,5 +4568,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796007249.8125863
+ "last_linkedin": 1796010849.367118
 }
