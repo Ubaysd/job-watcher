@@ -2254,7 +2254,10 @@
    "6266492004",
    "6269954004",
    "6271872004",
-   "6274171004"
+   "6274171004",
+   "6275208004",
+   "6275226004",
+   "6275234004"
   ],
   "Ledger": [
    "1b09c6a3-98ce-4c45-8ae4-7fed697acf06",
@@ -3801,6 +3804,7 @@
    "/job/Boston-MA/Field-Reimbursement-Manager--Dermatology---Boston-South--MA_R2880048",
    "/job/Bucharest/Customer-Experience-Partner_R2876442",
    "/job/Budapest/Closing---Reporting--Budapest-Hub--Senior-Accountant_R2880670",
+   "/job/Budapest/Digital-Product-Owner---Payroll--with-French-_R2874500",
    "/job/Budapest/Global-Translation-Manager_R2879630",
    "/job/Budapest/Regional-quality-documentation-manager_R2879631",
    "/job/Budapest/Sales-Order-Management-Senior-Analyst--French-Speaking-_R2879555",
@@ -4265,6 +4269,7 @@
    "/job/Singapore/Senior-Software-Engineer_R-277704",
    "/job/Singapore/Vice-President--Account-Manager--Asia-Pacific--MCDS-_R-294780",
    "/job/St-Leonards-Australia/Director--Specialist-Sales--Transfer-Solutions_R-292502",
+   "/job/St-Leonards-Australia/Senior-Managing-Consultant--Services-Business-Development_R-291403",
    "/job/St-Leonards-Australia/Senior-Principal--Services-Business-Development_R-294550",
    "/job/St-Leonards-Australia/Senior-Vice-President--Customer-Solutions-Center--Australasia_R-294466",
    "/job/Stockholm-Sweden/Sales-Manager--Northern-Europe_R-294426",
@@ -5027,5 +5032,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796119620.2622633
+ "last_linkedin": 1796123220.3266294
 }
