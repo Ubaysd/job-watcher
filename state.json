@@ -54,6 +54,7 @@
    "4486252464",
    "4486375615",
    "4486434580",
+   "4486898076",
    "4487025955",
    "4487030562",
    "4487266244",
@@ -975,6 +976,7 @@
    "348300",
    "348330",
    "348336",
+   "348411",
    "348451",
    "348473",
    "348478",
@@ -1505,6 +1507,7 @@
    "f26731c7-3606-4a7f-91bc-9bd5c981c322",
    "f2a6ea35-bab1-477c-96f1-8e05b22c9635",
    "f2d4e236-7cd0-4372-85d3-b1c705064799",
+   "f5dd1fb1-c2f6-4d35-8fc6-923e45e65964",
    "f7c532d0-bc05-460f-aa1c-f530f74c7eac",
    "fdedbc76-aac6-4979-b616-bf9d95d45fbf"
   ],
@@ -3541,7 +3544,10 @@
    "/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10448202-1",
    "/job/Marseille-Area/XMLNAME--ET22-Ingnieur-Dynamique-et-Vibrations--F-H-_JR10454337",
    "/job/Marseille-Area/XMLNAME--ET22-Responsable-Conception-Systme-d-Armement--F-H-_JR10432645",
+   "/job/Marseille-Area/XMLNAME--ET22R-Industrial-Work-Package-Responsible--f-h-_JR10433089",
    "/job/Marseille-Area/XMLNAME--ET22R-Ingnieur-Systmes-pour-l-architecture-des-donnes-de-Maintenance--f-h-_JR10453938",
+   "/job/Marseille-Area/XMLNAME--ET22R-Innovation-Work-Package-Manager--f-h-_JR10433099",
+   "/job/Marseille-Area/XMLNAME--ET22R-Innovation-product-manager--f-h-_JR10433885",
    "/job/Marseille-Area/XMLNAME--ET22R-Transmission-System-Design-Responsible--f-m-_JR10451132",
    "/job/Marseille-Area/XMLNAME--ET6R-Rotor-Analysis-Engineer--m-f-_JR10441309-1",
    "/job/Maulte-Area/Airbus-Atlantic---Responsable-Operating-System---Lean-Manager--All-Gender-_JR10403969-1",
@@ -3602,6 +3608,7 @@
    "/job/Nantes-Area/STAGE-2027---Ingnieur-gestion-de-projet---amnagement-et-ergonomie--ALL-GENDER-_JR10446349",
    "/job/Nantes-Area/STAGE-2027---Ingnieur-projets-en-support-production--ALL-GENDER-_JR10441176",
    "/job/Nantes-Area/STAGE-2027---Planification-de-production--all-gender-_JR10446733",
+   "/job/Nantes-Area/Stage-2027---Ingnieur-Gestion-de-Projets-Industriels--ALL-GENDER-_JR10444288",
    "/job/Nordenham/Elektroniker---Mechatroniker-in-der-Instandhaltung--m-w-d-_JR10431521",
    "/job/Nordenham/Meister-Oberflchenschutz--m-w-d-_JR10423097",
    "/job/Nordenham/Praktikum-im-Bereich-Composite-Design-Structure-Site-Engineering-NOR_JR10456015",
@@ -3669,6 +3676,7 @@
    "/job/Sevilla-Area/A400M-Quality-Program-DGAM-Focal-Point_JR10452196-1",
    "/job/Sevilla-Area/Customs-Specialist--Temp-Agency-_JR10460902",
    "/job/Sevilla-Area/ETT-SOM-Supply-Chain-Operations-Manager--Temp-Agency-_JR10461047",
+   "/job/Sevilla-Area/LTA-FAL---FL-Quality-Conformance-Manager--Temp-Agency-_JR10459886",
    "/job/Sevilla-Area/M-L-Programme-Quality-Manager--Temp-Agency-_JR10457757",
    "/job/Sevilla-Area/Manufacturing-Engineer-Airframe-A400M_JR10455403-1",
    "/job/Sevilla-Area/Manufacturing-Engineering-FTC-A400M_JR10442459-1",
@@ -5012,5 +5020,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796116020.398003
+ "last_linkedin": 1796119620.2622633
 }
