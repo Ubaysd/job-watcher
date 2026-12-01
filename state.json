@@ -4779,7 +4779,7 @@
   "Spotify": "ok",
   "Ubisoft": "ok",
   "Visa": "error",
-  "Airbus": "ok",
+  "Airbus": "error",
   "Thales": "error",
   "Sanofi": "ok",
   "Mastercard": "ok",
@@ -4974,5 +4974,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796101493.4582229
+ "last_linkedin": 1796105093.7692928
 }
