@@ -3935,6 +3935,7 @@
    "/job/St-Louis-MO/US-Transplantation-Medical-Scientific-Liaisone-Liaison--MSL-_R2878644",
    "/job/Stockholm/Customer-Experience-Specialist--CES----RD-RBD---Sweden---Norway_R2874882",
    "/job/Stockholm/Regulatory-Affairs-Student-Worker_R2881145",
+   "/job/Suzhou-Jiangsu/Medical-Information--Communication-Manager_R2880521",
    "/job/Suzhou-Jiangsu/Medical-Information-Communication-Repres_R2880128",
    "/job/Swiftwater-PA/DS-PCU-Specialist--Quality-Systems_R2877205",
    "/job/Swiftwater-PA/Production-Technician_R2872194",
@@ -4736,7 +4737,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4958,5 +4959,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796090693.1552293
+ "last_linkedin": 1796094293.5775626
 }
