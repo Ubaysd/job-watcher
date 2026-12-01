@@ -189,7 +189,8 @@
    "4496088781",
    "4496215141",
    "4496538824",
-   "4496553746"
+   "4496553746",
+   "4496580548"
   ],
   "Datadog": [
    "1497543",
@@ -1417,7 +1418,8 @@
    "351942",
    "351943",
    "351945",
-   "351958"
+   "351958",
+   "351961"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -3772,6 +3774,7 @@
    "/job/Buenos-Aires/Medical-Science-Liaison_R2876011",
    "/job/Cairo/Customer-Experience-Partner_R2870428-1",
    "/job/Cairo/Liquids-Production-Pharmacist_R2858734",
+   "/job/Cambridge-MA/Associate-Director--Product-Owner---Patient-Agentic-Analytics_R2879479-1",
    "/job/Cambridge-MA/Associate-Director-of-Patient-Experience-Marketing--LSD-Rare-Disease_R2879144",
    "/job/Cambridge-MA/Case-Manager---Tzield_R2880478-1",
    "/job/Cambridge-MA/Content-Operations-Lead_R2878465-1",
@@ -4743,7 +4746,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -4812,6 +4815,7 @@
   "bpifrance product owner digibot f h",
   "cgi consultant e experimente manager transformation agile energy & utilities f h",
   "cgi product owner f h",
+  "cgi product owner secteur public et transport f h",
   "chanel cdi chef de produit broderies pret a porter h f x",
   "credit chef de projet business process management bpm h f",
   "credit chef de projet data ia h f",
@@ -4912,6 +4916,7 @@
   "salesforce senior project manager professional services",
   "salesforce senior technical program manager digital enterprise technology",
   "salesforce transformation & strategic programs senior manager customer success",
+  "sanofi associate director product owner patient agentic analytics",
   "sap client delivery manager sovereign cloud delivery f h",
   "schneider digital & technical product manager energy experience & feature",
   "societe assistant analyst risques de credit & product owner",
@@ -4965,5 +4970,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796097893.7918432
+ "last_linkedin": 1796101493.4582229
 }
