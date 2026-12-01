@@ -1409,6 +1409,7 @@
    "351849",
    "351851",
    "351852",
+   "351860",
    "351861",
    "351862",
    "351863",
@@ -3420,7 +3421,8 @@
    "744000164336939",
    "744000164550039",
    "744000164616069",
-   "744000164616579"
+   "744000164616579",
+   "744000164617170"
   ],
   "Airbus": [
    "",
@@ -4113,6 +4115,7 @@
    "/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865537",
    "/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
    "/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Process-Engineering-Swiftwater-PA_R2863610",
+   "/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242",
    "/job/Taipei/Medical-Excellence-Lead--Hong-Kong-and-Taiwan_R2859977",
    "/job/Taipei/Medical-Lead--Rare-Blood-Disorders-Hong-Kong-and-Taiwan_R2859023",
    "/job/Taipei/Sales-Representative--Dupixent---_R2879367",
@@ -4295,6 +4298,7 @@
    "/job/OFallon-Missouri/Manager--Legal-Compliance_R-291937",
    "/job/OFallon-Missouri/Manager--Product-Management_R-290818",
    "/job/OFallon-Missouri/Senior-Platform-Engineer_R-291795",
+   "/job/OFallon-Missouri/Senior-Software-Development-Engineer_R-287313",
    "/job/OFallon-Missouri/Senior-Software-Engineer_R-289666",
    "/job/OFallon-Missouri/Software-Engineer-II_R-292582-1",
    "/job/OFallon-Missouri/VP-Global-Enablement--Experience----Operations_R-291448-1",
