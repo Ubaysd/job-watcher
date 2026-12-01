@@ -914,6 +914,7 @@
    "338763",
    "339929",
    "340017",
+   "340267",
    "340270",
    "340271",
    "340315",
@@ -925,6 +926,7 @@
    "341697",
    "342043",
    "342371",
+   "342509",
    "342715",
    "342720",
    "342724",
@@ -1259,6 +1261,7 @@
    "351414",
    "351422",
    "351449",
+   "351458",
    "351467",
    "351471",
    "351472",
@@ -2041,7 +2044,8 @@
    "6225658004",
    "6234808004",
    "6250185004",
-   "6251931004"
+   "6251931004",
+   "6276066004"
   ],
   "BlaBlaCar": [
    "0a902372-6643-46d6-a293-0da10653e0a1",
@@ -3891,6 +3895,7 @@
    "/job/Aramon/stage-6-mois--validation-des-procds-de-purification_R2873905",
    "/job/Aramon/stage-6-mois-fiabilit-mthodes-en-maintenance_R2879366",
    "/job/Aramon/stage-6-mois-modlisation-dynamique-de-procds-pharmaceutiques_R2873828",
+   "/job/Baltimore-MD/Area-Business-Manager---ENT---Baltimore--MA_R2879935",
    "/job/Barcelona/AI-Portfolio-Operations-Analyst---VIE-Contract_R2872151",
    "/job/Barcelona/Communication-Business-Partner_R2880629",
    "/job/Barcelona/Country-Safety-Officer---VIE-Contract_R2879436",
@@ -4991,7 +4996,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5004,7 +5009,7 @@
   "Contentsquare": "ok",
   "Algolia": "ok",
   "Criteo": "error",
-  "BlaBlaCar": "ok",
+  "BlaBlaCar": "error",
   "ManoMano": "error",
   "Swile": "ok",
   "Spendesk": "error",
@@ -5218,5 +5223,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796152308.3691623
+ "last_linkedin": 1796155908.6519823
 }
