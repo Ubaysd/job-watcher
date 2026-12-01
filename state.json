@@ -877,14 +877,17 @@
    "8957093002",
    "8957097002",
    "8957104002",
+   "8957653002",
    "8959549002",
    "8961167002",
    "8962191002",
+   "8962940002",
    "8963537002",
    "8963786002"
   ],
   "Oracle": [
    "313133",
+   "333287",
    "333346",
    "334821",
    "334943",
@@ -1459,7 +1462,8 @@
    "352110",
    "352118",
    "352190",
-   "352194"
+   "352194",
+   "352212"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -1490,6 +1494,7 @@
    "42594b68-6e91-49d2-a0e4-cedfb1b5f72c",
    "42829777-eda3-44aa-8737-918f2d0aeabf",
    "43058e44-cfe8-47de-b926-1af11d9e477a",
+   "455320d9-9f51-412b-a761-f71f27321401",
    "47e64e26-220b-4fd2-ac55-140734f93b2e",
    "4eae9120-4e70-4e32-89f3-1919e43a31ac",
    "561efbc5-8b5f-4661-afe1-19f031a5a0d6",
@@ -3593,6 +3598,7 @@
    "/job/Manching/Working-Student--d-f-m--within-Marketing-Combat-Air-Systems_JR10459289",
    "/job/Marignane/Lead-SAP-Product-Manager---Industry-Domain--M-F-_JR10460027",
    "/job/Marignane/XMLNAME--DigitalCampus---Senior-SAP-Product-Manager-Production_JR10460017",
+   "/job/Marseille-Area/Airbus-Protect---Avionic-SDR---Interconnect-Hlicoptres----All-Gender-_JR10448181",
    "/job/Marseille-Area/Airbus-Protect---SMO-Engineer----All-Gender-_JR10461851",
    "/job/Marseille-Area/Aircraft-Technical-Services-Product-Manager-F-H_JR10431706-1",
    "/job/Marseille-Area/Chef-de-Projet-HTeaming---Transformation--F-H-_JR10456736",
@@ -3727,6 +3733,7 @@
    "/job/Rochefort/Airbus-Atlantic---Intgrateur-Systmes-lectriques---Cabin-Interior--All-Gender-_JR10323701-1",
    "/job/Rochefort/Airbus-Atlantic---Technicien-d-ordonnancement--All-Gender-_JR10434820",
    "/job/Rochefort/STAGE-2027---Ingnieur-en-innovation-digitale--ALL-GENDER-_JR10438049",
+   "/job/Saint-Martin-M29/Ingnieur-Mthodes-Mtiers--f-h-_JR10453018",
    "/job/Saint-Nazaire-Area/Rfrent-Technique-Laboratoire--H-F-_JR10420435-1",
    "/job/Saint-Nazaire-Area/STAGE-2027---Amlioration-de-la-Performance-Industrielle-A350--ALL-GENDER-_JR10441562",
    "/job/Saint-Nazaire-Area/STAGE-2027---Animateur-Qualit---Structure-A350--ALL-GENDER-_JR10446994",
