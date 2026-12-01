@@ -63,6 +63,7 @@
    "4487756383",
    "4488174522",
    "4488178408",
+   "4489136176",
    "4489798347",
    "4490770149",
    "4491432513",
@@ -1456,7 +1457,8 @@
    "352109",
    "352110",
    "352118",
-   "352190"
+   "352190",
+   "352194"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -3577,6 +3579,7 @@
    "/job/Manching/A400M-Fluggertmechaniker---Aircraft-Mechanic--d-f-m-_JR10453866",
    "/job/Manching/Composite-Structural-Design-Engineer--d-m-w-_JR10461439",
    "/job/Manching/Eurodrone-Overall-RPAS-Design-Chief-Engineer--d-f-m-_JR10425157",
+   "/job/Manching/Full-Stack-Entwickler--d-w-m-_JR10457760",
    "/job/Manching/M-P-Composite-Technology-Engineer--m-f-d-_JR10461503",
    "/job/Manching/Product-Security-Architect--d-f-m-_JR10455977-1",
    "/job/Manching/Program-Quality-Manager-EF---ESCAN--d-f-m-_JR10452431",
@@ -4009,6 +4012,7 @@
    "/job/Morristown-NJ/Associate-Director--Patient-Support-Service-Operations---Affordability-Programs_R2879092-1",
    "/job/Morristown-NJ/ERP-Solution-Delivery-Expert---Customer-Service---Trade_R2879994-1",
    "/job/Morristown-NJ/Head--B2B-and-Digital-Commerce_R2879621-1",
+   "/job/Morristown-NJ/Head-of-Events---Engagements--North-America_R2875847-1",
    "/job/Morristown-NJ/Lead--State-Government-Relations--East-Central-Region_R2879254",
    "/job/Morristown-NJ/Lead--Trade---Channel-Management_R2879463",
    "/job/Morristown-NJ/Lead-Data-Analyst--Market-Research---Competitive-Intelligence_R2876910",
@@ -4024,6 +4028,7 @@
    "/job/New-York-City-NY/Hemophilia-Area-Business-Manager---New-York_R2874041-1",
    "/job/Newark-NJ/Area-Business-Manager--Rare-Hematology--Allergy-Immunology---North-Jersey---Manhattan_R2879273",
    "/job/Ocoyoacac/Operador_R2876876",
+   "/job/Ocoyoacac/Process-Engineer_R2876638-1",
    "/job/Ocoyoacac/Quality-Risk-Management-Lead_R2879826",
    "/job/Omaha-NE/Area-Business-Manager--Hematology-Oncology---Omaha--NE_R2879627-1",
    "/job/Orlando-FL/Area-Business-Manager--Allergy-Immunology--Orlando--FL---Fort-Lauderdale--FL_R2875037",
@@ -5137,5 +5142,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796137772.471736
+ "last_linkedin": 1796141372.7573128
 }
