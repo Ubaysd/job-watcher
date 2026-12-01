@@ -3365,7 +3365,8 @@
    "744000164045990",
    "744000164050719",
    "744000164324935",
-   "744000164336939"
+   "744000164336939",
+   "744000164550039"
   ],
   "Airbus": [
    "",
@@ -3398,6 +3399,7 @@
    "/job/Bangkok-Area/Product-Support-Representative--Japanese-fluent-written-and-spoken--_JR10406271",
    "/job/Barcelona/GIS-and-Mapping-intern_JR10460782",
    "/job/Beijing/Design-Engineer_JR10462621",
+   "/job/Belfast/IT-in-Operational-Technologies-Specialist_JR10402866",
    "/job/Belfast/Senior-Design-Engineer---Dimensional-Management_JR10441086",
    "/job/Belfast/Senior-Design-Engineer---MRB--Nightshift-_JR10441058",
    "/job/Bingen-WA/Composite-Technician-B_JR10456264",
@@ -3656,6 +3658,7 @@
    "/job/Pierrelatte/Dessinateur-Projeteur-Mcanique--F-H-_JR10461933",
    "/job/Pierrelatte/Technicien-Validation-Systme-et-Cyberscurit--F-H-_JR10461901",
    "/job/Pierrelatte/Tlpilote-drones--F-H-_JR10461584",
+   "/job/Portsmouth/Commodity-Manager-Ground-Segment_JR10411680-1",
    "/job/Portsmouth/Export-Control-Placement--12-months-_JR10432225",
    "/job/Portsmouth/Facilities-Management-Placement--12-months-_JR10426760",
    "/job/Prestwick/R-T-Engineer--Aerospace-_JR10461204",
@@ -3900,6 +3903,7 @@
    "/job/Hyderabad/Analyst-Market-Research---MRCI-_R2880605-1",
    "/job/Hyderabad/Analytics-Platforms-Analyst_R2871874",
    "/job/Hyderabad/Central-Clinical-Research-Associate_R2879977",
+   "/job/Hyderabad/Digital-Product-Management-Server---OS_R2839316",
    "/job/Hyderabad/Expert-Scientific-Writer_R2870905-2",
    "/job/Hyderabad/Integration-Platform-Engineer_R2872422",
    "/job/Hyderabad/Junior-Drawer---CAD-services_R2879159",
@@ -4230,6 +4234,7 @@
    "/job/Pune-India/Senior-Software-Engineer_R-294358",
    "/job/Pune-India/Senior-Software-Engineer_R-294362-1",
    "/job/Pune-India/Senior-Software-Engineer_R-294542",
+   "/job/Pune-India/Senior-Software-Engineer_R-294786",
    "/job/Pune-India/Senior-Specialist--HR-Services_R-286197",
    "/job/Pune-India/Senior-Specialist--Implementation_R-293011-1",
    "/job/Pune-India/Senior-Specialist--Product-Operations---Customer-Experience--Payments-_R-294575",
@@ -4622,6 +4627,7 @@
    "/job/United-Arab-Emirates---Dubai/Forward-Deployed-Engineer_JR348987",
    "/job/United-Arab-Emirates---Dubai/General-Business-Account-Executive-Arabic-speaking_JR367599",
    "/job/United-Kingdom---England---Remote/Global-Acceleration-Hub---Go-to-Market-Solutions-Lead--Loyalty-Cloud_JR368997",
+   "/job/United-Kingdom---London/Business-Development-Representative_JR352286",
    "/job/United-Kingdom---London/Consumption-Value-Senior-Manager--AI---API-Solutions_JR369240",
    "/job/United-Kingdom---London/Corporate-Counsel_JR369430-1",
    "/job/United-Kingdom---London/Customer-Success-Manager---FinTech-and-Health-Life-Sciences_JR360206",
@@ -5055,5 +5061,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796126973.0145204
+ "last_linkedin": 1796130572.3235629
 }
