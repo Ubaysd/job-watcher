@@ -1430,6 +1430,7 @@
    "351916",
    "351921",
    "351928",
+   "351929",
    "351930",
    "351931",
    "351942",
@@ -1578,6 +1579,7 @@
    "3c8dfcd2-822e-419e-8c06-1cae00e08aa2",
    "3ce4c3d1-c88a-463e-ad74-861a9e1feb86",
    "3d25542f-258b-4ff9-bf1a-4d38d2326531",
+   "3d583840-d762-45a7-ac7e-07b590c6cbd2",
    "3f730db0-7262-4811-ada8-420b7b446745",
    "41224533-6e1c-45a5-9c18-7b1c3104c92d",
    "42949a69-206a-426d-8a75-fa48ce384ad1",
@@ -3180,6 +3182,7 @@
    "8421413",
    "8421434",
    "8421452",
+   "8422270",
    "8429801",
    "8430938"
   ],
@@ -3556,6 +3559,8 @@
    "/job/Lisbon-Airbus-Portugal/End-2-End-Operations-Quality-Assurance_JR10459442",
    "/job/Lisbon-Airbus-Portugal/HO-People---Culture--Workplace---IT_JR10459211",
    "/job/Lisbon-Airbus-Portugal/Service-Ordering-and-Invoicing-Officer_JR10461154",
+   "/job/Madrid-Area/FPGA-Development-Engineer_JR10387040-1",
+   "/job/Madrid-Area/Product-Assurance-Manager_JR10421071",
    "/job/Manching/A400M-Fluggertmechaniker---Aircraft-Mechanic--d-f-m-_JR10453866",
    "/job/Manching/Composite-Structural-Design-Engineer--d-m-w-_JR10461439",
    "/job/Manching/Eurodrone-Overall-RPAS-Design-Chief-Engineer--d-f-m-_JR10425157",
@@ -4384,6 +4389,7 @@
    "/job/Belgium---Brussels/Forward-Deployed-Engineer_JR368808",
    "/job/Belgium---Brussels/Forward-Deployed-Engineer_JR369123",
    "/job/Belgium---Brussels/Specialist-Account-Executive---Data360_JR367862",
+   "/job/Brazil---Remote/Customer-Success-Manager---Digital--BRASILIA_JR368900",
    "/job/Brazil---Sao-Paulo/Agentforce-Sales-Specialist---CBU-Brazil_JR369295",
    "/job/Brazil---Sao-Paulo/Customer-Success-Manager_JR368745",
    "/job/Brazil---Sao-Paulo/Sales-Director_JR368896",
@@ -4487,6 +4493,7 @@
    "/job/Illinois---Chicago/Product-Marketing-Sr-Lead_JR369148",
    "/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713",
    "/job/Illinois---Chicago/SMB-Account-Executive---Data-Foundation--MuleSoft---Informatica-_JR347118",
+   "/job/Illinois---Chicago/Senior--Director-Technical-Architect--Regulated-Industries_JR365567",
    "/job/Illinois---Chicago/Senior-Solution-Architect-Solution-Consulting-Director--Field-Service-_JR364842-1",
    "/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619",
    "/job/Illinois---Chicago/Sr-Enterprise-Architect---Agentforce-for-Operations_JR365437",
@@ -5103,5 +5110,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796134172.311128
+ "last_linkedin": 1796137772.471736
 }
