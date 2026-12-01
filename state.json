@@ -193,7 +193,9 @@
    "4496215141",
    "4496538824",
    "4496553746",
-   "4496580548"
+   "4496580548",
+   "4496635524",
+   "4497026839"
   ],
   "Datadog": [
    "1497543",
@@ -1623,6 +1625,7 @@
    "41224533-6e1c-45a5-9c18-7b1c3104c92d",
    "42949a69-206a-426d-8a75-fa48ce384ad1",
    "43e563b6-3950-4f61-9c6a-72e9269d23a7",
+   "44a38da4-033d-44b8-bfe9-0073cc373c33",
    "483672d5-1903-45d3-8fe8-63025f655ccd",
    "48c185af-22d2-4137-9d86-cd450175d297",
    "4a6d6c9a-bd54-4007-b473-44fde9b41c90",
@@ -3677,6 +3680,7 @@
    "/job/Mnchen-Area/Network-Architect---Product-Manager-Network--m-f-d-_JR10451758-1",
    "/job/Mnchen-Area/Supportability-Engineer--d-m-w-_JR10414448",
    "/job/Mnchen-Area/Werkstudent--d-m-w--fr-unser-Reinraum-Management-im-Bereich-Space_JR10458518",
+   "/job/Mobile-Area-AL/ADU-EDU-Technician_JR10461099-1",
    "/job/Mobile-Area-AL/Aircraft-Quality-Inspector--Multiple-Shifts-_JR10413026",
    "/job/Mobile-Area-AL/Aircraft-Systems-Installation---A220_JR10461103",
    "/job/Mobile-Area-AL/Cabin-Systems-Engineer-I--Contract-_JR10451486",
@@ -4077,6 +4081,7 @@
    "/job/Orlando-FL/Area-Business-Manager--Allergy-Immunology--Orlando--FL---Fort-Lauderdale--FL_R2875037",
    "/job/Paris/Data---AI-Engineer_R2870666",
    "/job/Paris/Global-Head-of-Portfolio-Strategy_R2878459-1",
+   "/job/Pearl-River-NY/Production-Operator_R2869992",
    "/job/Praha/Launch-Lead-T1D_R2869230",
    "/job/Reading/NHS-Engagement-and-Access-Associate---East-of-England-London--Fixed-term-_R2879034-1",
    "/job/Reading/NHS-Engagement-and-Access-Associate---North-of-England--Fixed-term-_R2879031-1",
@@ -4471,6 +4476,7 @@
    "/job/Brazil---Remote/Customer-Success-Manager---Digital--BRASILIA_JR368900",
    "/job/Brazil---Sao-Paulo/Agentforce-Sales-Specialist---CBU-Brazil_JR369295",
    "/job/Brazil---Sao-Paulo/Customer-Success-Manager_JR368745",
+   "/job/Brazil---Sao-Paulo/Principal-Solution-Engineer_JR369706",
    "/job/Brazil---Sao-Paulo/Sales-Director_JR368896",
    "/job/Brazil---Sao-Paulo/Senior-Manager--Sales---Middle-Market_JR368111",
    "/job/California---Remote/Product-Management-Senior-Director_JR369575",
@@ -4530,6 +4536,7 @@
    "/job/Canada---Montreal/Informatica-Cloud-Account-Executive--MDM_JR365287",
    "/job/Canada---Montreal/Lead--Account-Solution-Engineer-Manufacturing---Automotive_JR366056",
    "/job/Canada---Toronto-Metro---Remote/Enterprise-Account-Executive--Tableau_JR369041-1",
+   "/job/Canada---Toronto/Director--Competitive-Intelligence_JR367342",
    "/job/Canada---Vancouver/Analytics-Specialist-SE--Commercial-FINS---Canada----Senior-Lead-Solution-Engineer_JR365736",
    "/job/Chile---Santiago/Customer-Success-Manager_JR368811",
    "/job/Colombia---Bogota/Lead-Solution-Engineer_JR368905",
@@ -4560,6 +4567,7 @@
    "/job/Germany---Munich/Senior--Account-SE_JR367417-1",
    "/job/Illinois---Chicago-Metro---Remote/Senior-Solution-Engineer---Nonprofits_JR368842",
    "/job/Illinois---Chicago-Metro---Remote/Technical-Architect--Products--Auto--Consumer--Or-Energy-Industry-_JR358273",
+   "/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757",
    "/job/Illinois---Chicago/Agentforce-Success-Architect_JR336652",
    "/job/Illinois---Chicago/Business-Development-Associate_JR347430-1",
    "/job/Illinois---Chicago/Business-Operations--Senior-Analyst_JR368398",
@@ -5027,6 +5035,7 @@
   "amundi responsable maintenance applicative & transformation h f",
   "amundi senior project manager m f",
   "assurances cheffe chef de produit f h assurances collectives",
+  "assurances cheffe chef de projet f h assurances collectives",
   "auchan chef de produit mdd alimentaire f h",
   "axa product owner",
   "axa xdr product owner",
@@ -5037,6 +5046,7 @@
   "bpce chef de projet si h f securite financiere",
   "bpifrance product owner cash management",
   "bpifrance product owner digibot f h",
+  "capgemini product owner assurance",
   "cgi consultant e experimente manager transformation agile energy & utilities f h",
   "cgi product owner f h",
   "cgi product owner secteur public et transport f h",
@@ -5194,5 +5204,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796148709.0748248
+ "last_linkedin": 1796152308.3691623
 }
