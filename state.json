@@ -150,6 +150,7 @@
    "4494757022",
    "4494771166",
    "4494822257",
+   "4494894654",
    "4494958661",
    "4494985460",
    "4494988496",
@@ -159,6 +160,7 @@
    "4495046796",
    "4495058992",
    "4495102374",
+   "4495105325",
    "4495220193",
    "4495237305",
    "4495243241",
@@ -196,6 +198,8 @@
    "4496553746",
    "4496580548",
    "4496635524",
+   "4496662812",
+   "4496675229",
    "4497026839"
   ],
   "Datadog": [
@@ -1508,6 +1512,7 @@
    "352223",
    "352225",
    "352228",
+   "352246",
    "352287",
    "352361"
   ],
@@ -5052,11 +5057,11 @@
   "Spotify": "ok",
   "Ubisoft": "ok",
   "Visa": "error",
-  "Airbus": "ok",
+  "Airbus": "error",
   "Thales": "error",
-  "Sanofi": "ok",
-  "Mastercard": "ok",
-  "Salesforce": "ok",
+  "Sanofi": "error",
+  "Mastercard": "error",
+  "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
@@ -5114,6 +5119,7 @@
   "dassault pmo project manager it is f h",
   "datadog senior product manager application performance monitoring",
   "decathlon chef de projet lille permanent cdi",
+  "decathlon group digital product manager corpops people f m d",
   "decathlon senior product manager conception & design f m d",
   "decathlon senior product manager customer profile f m d",
   "doctolib lead product manager patient data collection x f m",
@@ -5131,6 +5137,7 @@
   "free work chef de projet informatique technique informatique moe niveau 3 h f it freelance",
   "free work chef de projet informatique technique informatique system owner cloud prive suse vmware freelance it freelance",
   "free work chef de projet moe assurance epargne h f",
+  "free work chef de projet moe h f",
   "free work chef de projet product owner services connectes",
   "free work chef de projet sae h f",
   "free work chef de projet si finance senior facturation electronique & tresorerie",
@@ -5250,5 +5257,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796163108.4419131
+ "last_linkedin": 1796166840.0000377
 }
