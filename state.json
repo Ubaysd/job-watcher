@@ -1210,6 +1210,7 @@
    "351259",
    "351264",
    "351268",
+   "351269",
    "351273",
    "351274",
    "351276",
@@ -5067,7 +5068,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "error",
+  "Societe Generale": "ok",
   "Amundi": "ok"
  },
  "alerted": [
