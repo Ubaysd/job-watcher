@@ -1514,7 +1514,8 @@
    "352228",
    "352246",
    "352287",
-   "352361"
+   "352361",
+   "352367"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -3264,7 +3265,8 @@
    "8421452",
    "8422270",
    "8429801",
-   "8430938"
+   "8430938",
+   "8435342"
   ],
   "Spotify": [
    "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -5065,7 +5067,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "ok",
+  "Societe Generale": "error",
   "Amundi": "ok"
  },
  "alerted": [
