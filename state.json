@@ -3575,6 +3575,7 @@
    "/job/Mirabel/Responsable-principal-de-programme--Intgration---Fuselage-Integration-Senior-Program-Manager---Fuselage_JR10459719",
    "/job/Mnchen-Area/AI-Product-Owner--d-f-m-_JR10434325",
    "/job/Mnchen-Area/Algorithms-and-Simulation-Development-Engineer--d-f-m-_JR10457357",
+   "/job/Mnchen-Area/Digital-Product-Service---Maintenance-for-RPA---Agentic-Automation--d-f-m-_JR10435174",
    "/job/Mnchen-Area/Digital-Service--Maintenance---Development-for-RPA-Agentic_JR10435256-1",
    "/job/Mnchen-Area/Network-Architect---Product-Manager-Network--m-f-d-_JR10451758-1",
    "/job/Mnchen-Area/Supportability-Engineer--d-m-w-_JR10414448",
@@ -4850,7 +4851,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "ok",
+  "Societe Generale": "error",
   "Amundi": "ok"
  },
  "alerted": [
