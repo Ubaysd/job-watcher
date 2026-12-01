@@ -1037,6 +1037,7 @@
    "349721",
    "349733",
    "349742",
+   "349748",
    "349761",
    "349767",
    "349771",
@@ -1983,6 +1984,7 @@
    "af15ce6a-4685-47b8-9143-9b0d829bc053",
    "b114b036-c0aa-4d21-9ace-409806324aeb",
    "ba803e87-358f-4519-8204-8a7321b8f008",
+   "c830e91d-ac91-404b-970d-c1625801adca",
    "ca88d07e-28c7-42fe-a705-45f8fe09fcad",
    "cbd34701-a9d5-41fc-957c-65e6f2d5c7d2",
    "d199d502-9a40-4178-8d80-4878c907f14f",
@@ -3416,7 +3418,9 @@
    "744000164050719",
    "744000164324935",
    "744000164336939",
-   "744000164550039"
+   "744000164550039",
+   "744000164616069",
+   "744000164616579"
   ],
   "Airbus": [
    "",
@@ -3829,6 +3833,7 @@
    "/job/Toulouse-Area/Process-Engineer-MOD-Leader_JR10437802",
    "/job/Toulouse-Area/Retrofit-Solution-Project-Manager--F-M-_JR10443086",
    "/job/Toulouse-Area/STAGE-2027---Amlioration-continue---FAL-A320--F-H-_JR10442438",
+   "/job/Toulouse-Area/STAGE-2027---Spcialiste-marketing-digital--H-F-_JR10444387",
    "/job/Toulouse-Area/STAGE-2027-Architecte-Cartographie---h-f-_JR10445380",
    "/job/Toulouse-Area/Satellite-Validation---Process-Engineer--M-F-X-_JR10445793",
    "/job/Toulouse-Area/Software-Method----Quality-Engineer--M-F-_JR10429073-1",
@@ -3912,6 +3917,7 @@
    "/job/Cambridge-MA/Content-Operations-Lead_R2878465-1",
    "/job/Cambridge-MA/Director--Market-Research--Sanofi-Immunology--Gastroenterology_R2880649",
    "/job/Cambridge-MA/Director--Patient-Support-Services--Hemophilia_R2879298-1",
+   "/job/Cambridge-MA/Director--Software-Engineering---Patient-Services_R2879456-1",
    "/job/Cambridge-MA/Field-Scientific-Associate-Director_R2878964",
    "/job/Cambridge-MA/Global-Marketing-Manager--Frexalimab-MS_R2879281",
    "/job/Cambridge-MA/HEVA--HEOR--Business-Partner_R2861221-1",
@@ -4033,6 +4039,7 @@
    "/job/Morristown-NJ/Associate-Director--Marketing-New-Products_R2879472",
    "/job/Morristown-NJ/Associate-Director--Marketing_R2879645",
    "/job/Morristown-NJ/Associate-Director--Patient-Support-Service-Operations---Affordability-Programs_R2879092-1",
+   "/job/Morristown-NJ/Director-Market-Access-Contracting_R2879296-1",
    "/job/Morristown-NJ/ERP-Solution-Delivery-Expert---Customer-Service---Trade_R2879994-1",
    "/job/Morristown-NJ/Head--B2B-and-Digital-Commerce_R2879621-1",
    "/job/Morristown-NJ/Head-of-Events---Engagements--North-America_R2875847-1",
@@ -5167,5 +5174,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796141372.7573128
+ "last_linkedin": 1796145108.4333172
 }
