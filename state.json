@@ -939,6 +939,7 @@
    "345371",
    "345396",
    "345398",
+   "345487",
    "345583",
    "345595",
    "345664",
@@ -1850,6 +1851,7 @@
   "Back Market": [
    "09ecb805-3072-4e44-a66b-17c4bdb738f5",
    "111cb12c-2afe-463a-bdb8-6b459157a5b4",
+   "136133fe-bb2d-498d-ae0f-45d603697dab",
    "154e6aa0-dbeb-4521-8135-3304118c822b",
    "1a51a66b-f0b4-41c4-a293-071751938f55",
    "1b3b2747-b7d0-4443-9b94-bf4c6f2680e9",
@@ -3727,6 +3729,7 @@
    "/job/Toulouse-Area/Technical-Advisor-Powerplant-Mechanical-Integrity---Lifing-M-F_JR10435978",
    "/job/Toulouse-Area/Technical-Data-Business-Application-Owner--F-M-_JR10450468",
    "/job/Toulouse-Area/Technologue-d-assemblage-de-cartes-lectroniques_JR10436559",
+   "/job/Toulouse-Area/Translatable-Text-Integration--Verification---Validation-engineer-for-avionics-equipments--m-f-_JR10437155",
    "/job/Toulouse-Area/Vibration-Support--Digital-Integration-Engineer_JR10441323-1",
    "/job/Toulouse-Area/Work-Package-Manager-for-Telecom-Ground-Systems---IRIS---M-F-_JR10447509",
    "/job/Toulouse-Area/XMLNAME--SARU-Spcialiste-des-oprations-logistiques-automatises-FAL-JLL--H-F-_JR10442704-1",
@@ -4999,5 +5002,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796112420.337944
+ "last_linkedin": 1796116020.398003
 }
