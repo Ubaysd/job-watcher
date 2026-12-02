@@ -200,7 +200,9 @@
    "4496635524",
    "4496662812",
    "4496675229",
-   "4497026839"
+   "4497026839",
+   "4497250471",
+   "4497255391"
   ],
   "Datadog": [
    "1497543",
@@ -5062,7 +5064,7 @@
   "Spotify": "ok",
   "Ubisoft": "ok",
   "Visa": "error",
-  "Airbus": "ok",
+  "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
   "Mastercard": "error",
@@ -5070,7 +5072,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "error",
+  "Societe Generale": "ok",
   "Amundi": "ok"
  },
  "alerted": [
@@ -5102,7 +5104,9 @@
   "bpce chef de projet si h f securite financiere",
   "bpifrance product owner cash management",
   "bpifrance product owner digibot f h",
+  "capgemini cheffe chef de projet senior",
   "capgemini product owner assurance",
+  "capgemini senior product owner",
   "cgi consultant e experimente manager transformation agile energy & utilities f h",
   "cgi product owner f h",
   "cgi product owner secteur public et transport f h",
@@ -5262,5 +5266,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796166840.0000377
+ "last_linkedin": 1796170439.6461554
 }
