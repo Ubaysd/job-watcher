@@ -4743,6 +4743,7 @@
    "/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157",
    "/job/India---Hyderabad/Member-of-Technical-Staff--Software-Engineering_JR356805",
    "/job/India---Hyderabad/Program-Manager---Strategy-and-Operations_JR327797",
+   "/job/India---Hyderabad/Salesforce-Senior-Architect_JR322959",
    "/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342",
    "/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1",
    "/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742",
@@ -5019,6 +5020,7 @@
    "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-commercial-support-equipe-distribution-france-monaco-h-f_117763.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-data-h-f_115015.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-en-developpement-informatique-h-f_117668.aspx",
+   "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-quantitative-specialist-etf-h-f_117930.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-vie-assistant-operations-risques-h-f_117842.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-vie-prague-compliance-officer-m-f_114613.aspx"
   ]
@@ -5127,7 +5129,7 @@
   "Thales": "error",
   "Sanofi": "error",
   "Mastercard": "error",
-  "Salesforce": "error",
+  "Salesforce": "ok",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
