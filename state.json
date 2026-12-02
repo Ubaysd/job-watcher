@@ -631,7 +631,8 @@
    "8418996",
    "8421876",
    "8429592",
-   "8430647"
+   "8430647",
+   "8437666"
   ],
   "GitLab": [
    "8396674002",
@@ -5155,8 +5156,8 @@
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "ok",
-  "Salesforce": "ok",
+  "Mastercard": "error",
+  "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
@@ -5216,6 +5217,7 @@
   "credit responsable d'activite f h digital dirco product manager sites et applications mobiles",
   "danone cdi chef de produit lait infantile nursie h f dec 2026",
   "dassault pmo project manager it is f h",
+  "datadog product manager ii real user monitoring",
   "datadog senior product manager application performance monitoring",
   "decathlon chef de projet lille permanent cdi",
   "decathlon group digital product manager corpops people f m d",
