@@ -1547,6 +1547,8 @@
    "352259",
    "352263",
    "352287",
+   "352309",
+   "352316",
    "352328",
    "352353",
    "352359",
@@ -1554,7 +1556,9 @@
    "352367",
    "352368",
    "352370",
-   "352380"
+   "352375",
+   "352380",
+   "352383"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -5107,7 +5111,7 @@
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "ok",
+  "Mastercard": "error",
   "Salesforce": "ok",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
