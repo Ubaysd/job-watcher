@@ -1019,6 +1019,7 @@
    "348280",
    "348299",
    "348300",
+   "348327",
    "348330",
    "348336",
    "348411",
@@ -2019,6 +2020,7 @@
    "3f405891-e2e9-4943-877d-f9c97096908e",
    "48c43af2-a28d-499d-bfc8-ace6118d978f",
    "54b5b0a5-a6ba-42a9-b12c-522faaf10dd7",
+   "59b5b739-fd7c-405f-8720-d63374dd1e15",
    "62563a8a-9712-4b3f-9865-9da9d3584257",
    "6cba42fb-3312-468d-89ae-23077b57644c",
    "71957e1b-e3c9-4c13-af12-df350ff1c76c",
@@ -2060,6 +2062,7 @@
    "6266597004",
    "6266602004",
    "6270038004",
+   "6271324004",
    "6274163004"
   ],
   "Contentsquare": [
@@ -3527,7 +3530,8 @@
    "744000164550039",
    "744000164616069",
    "744000164616579",
-   "744000164617170"
+   "744000164617170",
+   "744000164746538"
   ],
   "Airbus": [
    "",
@@ -5122,14 +5126,14 @@
   "Deezer": "error",
   "Sorare": "ok",
   "Stripe": "ok",
-  "Spotify": "ok",
+  "Spotify": "error",
   "Ubisoft": "ok",
   "Visa": "error",
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "error",
-  "Salesforce": "ok",
+  "Mastercard": "ok",
+  "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
