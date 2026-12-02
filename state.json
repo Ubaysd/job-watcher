@@ -947,6 +947,7 @@
    "341599",
    "341697",
    "342043",
+   "342339",
    "342371",
    "342509",
    "342715",
@@ -1016,6 +1017,7 @@
    "347947",
    "348103",
    "348217",
+   "348225",
    "348229",
    "348230",
    "348280",
@@ -5151,7 +5153,7 @@
   "Thales": "error",
   "Sanofi": "error",
   "Mastercard": "error",
-  "Salesforce": "ok",
+  "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
@@ -5354,5 +5356,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796210236.9376414
+ "last_linkedin": 1796213836.9133112
 }
