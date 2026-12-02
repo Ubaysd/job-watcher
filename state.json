@@ -69,6 +69,7 @@
    "4491432513",
    "4491565529",
    "4491572248",
+   "4492134873",
    "4492638183",
    "4492646455",
    "4492646456",
@@ -208,7 +209,9 @@
    "4497255391",
    "4497255429",
    "4497257801",
-   "4497260250"
+   "4497260250",
+   "4497278815",
+   "4497295012"
   ],
   "Datadog": [
    "1497543",
@@ -5085,7 +5088,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5095,7 +5098,7 @@
   "Doctolib": "ok",
   "Back Market": "ok",
   "Dataiku": "ok",
-  "Contentsquare": "error",
+  "Contentsquare": "ok",
   "Algolia": "ok",
   "Criteo": "error",
   "BlaBlaCar": "ok",
@@ -5111,7 +5114,7 @@
   "Deezer": "error",
   "Sorare": "ok",
   "Stripe": "ok",
-  "Spotify": "error",
+  "Spotify": "ok",
   "Ubisoft": "ok",
   "Visa": "error",
   "Airbus": "error",
@@ -5210,9 +5213,11 @@
   "free work product manager informatique technique informatique cloud kubernetes h f it freelance",
   "free work product owner chef de projet it",
   "free work product owner data h f",
+  "free work product owner h f",
   "free work product owner ia h f",
   "free work product owner product manager informatique tech cloud & container it freelance",
   "free work release train engineer rte senior safe transformation si iard niort 79 it freelance",
+  "free work salesforce project manager informatique sfcc it freelance",
   "free work sap s 4hana solution owner project manager informatique lob sales toulouse it freelance",
   "free work senior product owner data migration & transformation si it freelance",
   "gitlab ai transformation owner cro",
@@ -5318,5 +5323,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796188529.557045
+ "last_linkedin": 1796192129.895428
 }
