@@ -1498,6 +1498,7 @@
    "351958",
    "351960",
    "351961",
+   "351965",
    "352062",
    "352063",
    "352105",
@@ -1521,7 +1522,8 @@
    "352359",
    "352361",
    "352367",
-   "352370"
+   "352370",
+   "352380"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -5036,7 +5038,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5267,5 +5269,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796170439.6461554
+ "last_linkedin": 1796174039.6540036
 }
