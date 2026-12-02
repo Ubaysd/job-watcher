@@ -1211,6 +1211,7 @@
    "351264",
    "351268",
    "351269",
+   "351270",
    "351273",
    "351274",
    "351276",
@@ -1516,7 +1517,8 @@
    "352246",
    "352287",
    "352361",
-   "352367"
+   "352367",
+   "352370"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -5060,7 +5062,7 @@
   "Spotify": "ok",
   "Ubisoft": "ok",
   "Visa": "error",
-  "Airbus": "error",
+  "Airbus": "ok",
   "Thales": "error",
   "Sanofi": "error",
   "Mastercard": "error",
@@ -5068,7 +5070,7 @@
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
   "BNP Paribas": "error",
-  "Societe Generale": "ok",
+  "Societe Generale": "error",
   "Amundi": "ok"
  },
  "alerted": [
