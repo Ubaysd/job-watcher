@@ -2,8 +2,7 @@
 filters:
   title_include: "product owner|product manager|chef de produit|program manager|programme manager|project manager|chef de projet|PMO|TPM|delivery manager|head of product|transformation|AI use case|deployment strategist"
   title_exclude: "\\bstage\\b|\\bintern\\b|internship|stagiaire|alternance|alternant|apprenti|apprentice|working student|graduate|\\bVIE\\b|V\\.I\\.E"
-  location_include: "france|paris|ile-de-france|île-de-france|la défense|la defense|saint-ouen|nanterre|courbevoie|puteaux|issy|boulogne|levallois|montrouge|charenton"
-  # "Remote"/"Hybrid" seul, ou remote France/Europe/EMEA : gardé ; remote d'autres pays seulement : écarté
+  # lieu : IDF (sur site/hybride/remote) ou full remote France/Europe/EMEA -> voir location_ok() dans watcher.py
 
 # ats: auto -> le script teste Lever / Greenhouse / Ashby / SmartRecruiters avec les slugs candidats
 # et mémorise celui qui répond (state.json).
@@ -16,7 +15,13 @@ linkedin:
 companies:
   - {name: LinkedIn,      ats: linkedin}
 
-  # Tech / scale-ups (Mistral, Criteo, ManoMano, Spendesk, PayFit, Aircall, Deezer, Visa : couverts via LinkedIn)
+  # Tech / scale-ups
+  - {name: Mistral AI,    ats: auto, slugs: [mistral]}          # Lever (instance EU)
+  - {name: Spendesk,      ats: auto, slugs: [spendesk]}         # Lever
+  - {name: Aircall,       ats: auto, slugs: [aircall]}          # Lever
+  - {name: PayFit,        ats: auto, slugs: [payfit]}
+  - {name: ManoMano,      ats: auto, slugs: [manomano]}
+  - {name: Deezer,        ats: smartrecruiters, slug: Deezer}   # sensible à la casse
   - {name: Datadog,       ats: greenhouse, slug: datadog}
   - {name: GitLab,        ats: greenhouse, slug: gitlab}
   - {name: Oracle,        ats: oracle, host: eeho.fa.us2.oraclecloud.com, site: CX_45001}
@@ -39,17 +44,13 @@ companies:
   - {name: Ubisoft,       ats: auto, slugs: [Ubisoft2, Ubisoft]}
 
   # Workday : API appelée depuis le navigateur (sinon 429)
-  - {name: Airbus,     ats: workday, host: ag.wd3.myworkdayjobs.com, tenant: ag, site: Airbus}
-  - {name: Sanofi,     ats: workday, host: sanofi.wd3.myworkdayjobs.com, tenant: sanofi, site: SanofiCareers}
-  - {name: Mastercard, ats: workday, host: mastercard.wd1.myworkdayjobs.com, tenant: mastercard, site: CorporateCareers}
-  - {name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site}
+  - {name: Airbus,     ats: workday, host: ag.wd3.myworkdayjobs.com, tenant: ag, site: Airbus, every_minutes: 60}
+  - {name: Sanofi,     ats: workday, host: sanofi.wd3.myworkdayjobs.com, tenant: sanofi, site: SanofiCareers, every_minutes: 60}
+  - {name: Mastercard, ats: workday, host: mastercard.wd1.myworkdayjobs.com, tenant: mastercard, site: CorporateCareers, every_minutes: 60}
+  - {name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site, every_minutes: 60}
 
   # Grands groupes sans API publique -> rendu navigateur + diff des liens d'offres
   # (AXA, Allianz, BNP : site bloqué ou recherche introuvable -> couverts via LinkedIn)
-  - name: Societe Generale
-    ats: page
-    url: "https://careers.societegenerale.com/rechercher?query=product%20owner"
-    link_regex: "/offres-d-emploi/"
   - name: Amundi
     ats: page
     url: "https://jobs.amundi.com/job/list-of-jobs.aspx"
