@@ -5075,7 +5075,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "ok",
+  "LinkedIn": "error",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5107,7 +5107,7 @@
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "error",
+  "Mastercard": "ok",
   "Salesforce": "ok",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
@@ -5308,5 +5308,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796184929.2707987
+ "last_linkedin": 1796188529.557045
 }
