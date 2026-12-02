@@ -4332,6 +4332,7 @@
    "/job/Dubai-United-Arab-Emirates/Manager--Business-Development---Digital-Giant-Segment_R-291480-1",
    "/job/Dubai-United-Arab-Emirates/Senior-Managing-Consultant--Services-Business-Development--Mastercard-Direct-Services--MCDS--Segment_R-293454",
    "/job/Dublin-Ireland-Two-South-CountyInactive/Technical-Program-Manager-II_R-294508-1",
+   "/job/Dublin-Ireland/Director--Software-Engineering_R-293523",
    "/job/Dublin-Ireland/Manager--Product-Management---Client-Data-Onboarding--BE-O_R-293039",
    "/job/Dublin-Ireland/Senior-Data-Scientist_R-293021-1",
    "/job/Dublin-Ireland/Senior-Software-Engineer_R-291765",
@@ -4382,6 +4383,7 @@
    "/job/Lisbon-Portugal/Manager--Data---Insights-Strategy_R-291639",
    "/job/Lisbon-Portugal/Manager--Product-Architect_R-276823",
    "/job/Lisbon-Portugal/Manager--Product-Management---Identity-Solutions_R-289277",
+   "/job/Lisbon-Portugal/Sales-Specialist--Merchant-Solutions--Europe_R-290930",
    "/job/Lisbon-Portugal/Senior-Analyst--Market-Delivery_R-293203",
    "/job/London-England-Angel-Lane/Director-B2B-Travel-Acceptance-Solutions_R-287256",
    "/job/London-England-Angel-Lane/Global-Partner-Success---Business---Market-Insights_R-291511",
@@ -4971,6 +4973,7 @@
    "https://jobs.amundi.com/offre-de-emploi/emploi-internship-compliance-spanish-bilingual-m-f_117583.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-internship-real-assets-analyst-6-months-h-f_117525.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-middle-back-office-specialits-m-f_117821.aspx",
+   "https://jobs.amundi.com/offre-de-emploi/emploi-pmo-administrator-specified-purpose-contract-m-f_117939.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-priips-reporting-expertise-specialist-m-f_117550.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-reporting-specialist-m-f_117822.aspx",
    "https://jobs.amundi.com/offre-de-emploi/emploi-responsable-de-projets-immobiliers-h-f_112822.aspx",
@@ -5142,7 +5145,7 @@
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "error",
+  "Mastercard": "ok",
   "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
@@ -5165,6 +5168,7 @@
   "airbus retrofit solution project manager f m",
   "airbus supply chain project manager h f",
   "amundi chef de projet clients strategiques en actionnariat salarie h f",
+  "amundi pmo administrator specified purpose contract m f",
   "amundi responsable maintenance applicative & transformation h f",
   "amundi senior project manager m f",
   "assurances cheffe chef de produit f h assurances collectives",
@@ -5345,5 +5349,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796206636.2846975
+ "last_linkedin": 1796210236.9376414
 }
