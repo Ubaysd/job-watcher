@@ -161,6 +161,7 @@
    "4495058992",
    "4495102374",
    "4495105325",
+   "4495111447",
    "4495220193",
    "4495237305",
    "4495243241",
@@ -201,8 +202,13 @@
    "4496662812",
    "4496675229",
    "4497026839",
+   "4497245644",
+   "4497245864",
    "4497250471",
-   "4497255391"
+   "4497255391",
+   "4497255429",
+   "4497257801",
+   "4497260250"
   ],
   "Datadog": [
    "1497543",
@@ -5043,7 +5049,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5113,6 +5119,7 @@
   "bpifrance product owner cash management",
   "bpifrance product owner digibot f h",
   "capgemini cheffe chef de projet senior",
+  "capgemini product owner",
   "capgemini product owner assurance",
   "capgemini senior product owner",
   "cgi consultant e experimente manager transformation agile energy & utilities f h",
@@ -5250,6 +5257,7 @@
   "stripe technical program manager extensibility platform",
   "stripe technical program manager money as a service",
   "swile senior product manager",
+  "thales chef de projet logiciel f h",
   "thales engineering delivery manager cybersecurite f h",
   "thales ingenieur e product owner h f",
   "thales pmo manager junior f h",
@@ -5274,5 +5282,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796174039.6540036
+ "last_linkedin": 1796177639.8430529
 }
