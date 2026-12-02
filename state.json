@@ -1716,6 +1716,7 @@
    "4a6d6c9a-bd54-4007-b473-44fde9b41c90",
    "4c7e8e0a-0be9-47b8-b962-204a1360f11f",
    "4eac6ec3-c87a-4ba2-afec-eb72ee7a3f85",
+   "4fc680ff-7972-4540-92b2-5886cb531003",
    "50705d5a-7d97-4c05-aeb0-01370812a288",
    "53026bbb-ae54-4d96-8f7b-052c0b8b7b0e",
    "57bfdd71-f792-4d29-ad29-72207083f651",
@@ -5103,7 +5104,7 @@
   ]
  },
  "status": {
-  "LinkedIn": "error",
+  "LinkedIn": "ok",
   "Datadog": "ok",
   "GitLab": "ok",
   "Oracle": "ok",
@@ -5135,7 +5136,7 @@
   "Airbus": "error",
   "Thales": "error",
   "Sanofi": "error",
-  "Mastercard": "ok",
+  "Mastercard": "error",
   "Salesforce": "error",
   "AXA": "error",
   "Allianz (dont Allianz Partners, Trade, Direct)": "error",
@@ -5338,5 +5339,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796203036.4547758
+ "last_linkedin": 1796206636.2846975
 }
