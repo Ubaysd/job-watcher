@@ -61,6 +61,7 @@
    "4487523631",
    "4487711247",
    "4487756383",
+   "4487855910",
    "4488174522",
    "4488178408",
    "4489136176",
@@ -1572,7 +1573,8 @@
    "352375",
    "352380",
    "352383",
-   "352393"
+   "352393",
+   "352399"
   ],
   "Qonto": [
    "00916ad1-279a-4e73-bdfb-9013312f8ae6",
@@ -5134,7 +5136,7 @@
   "Contentsquare": "ok",
   "Algolia": "ok",
   "Criteo": "error",
-  "BlaBlaCar": "error",
+  "BlaBlaCar": "ok",
   "ManoMano": "error",
   "Swile": "ok",
   "Spendesk": "error",
@@ -5332,6 +5334,7 @@
   "stripe technical program manager extensibility platform",
   "stripe technical program manager money as a service",
   "swile senior product manager",
+  "thales chef de projet ia f h",
   "thales chef de projet logiciel f h",
   "thales engineering delivery manager cybersecurite f h",
   "thales ingenieur e product owner h f",
@@ -5357,5 +5360,5 @@
   "wivoo senior product owner data & digital",
   "worldline head of process transformation & customer excellence"
  ],
- "last_linkedin": 1796213836.9133112
+ "last_linkedin": 1796217437.0337987
 }
