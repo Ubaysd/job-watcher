@@ -10,17 +10,22 @@ filters:
 linkedin:
   keywords: ["product owner", "product manager", "chef de projet", "program manager", "chef de produit", "PMO"]
   pages: 2           # 50 offres les plus récentes, recherche unique regroupant les mots-clés
-  every_minutes: 60  # LinkedIn interrogé au plus une fois par heure (limite les 429)
+  every_minutes: 30  # au-delà LinkedIn bloque les IP GitHub (429) ; 15 min possible depuis la VM Oracle
+
+# Fraîcheur : on ne remonte que les offres "chaudes"
+freshness:
+  max_age_hours: 3      # publiée il y a moins de 3 h
+  max_applicants: 50    # LinkedIn : écarte au-delà de 50 candidats
+  skip_reposts: true    # LinkedIn : écarte les offres republiées
 
 companies:
   - {name: LinkedIn,      ats: linkedin}
+  # Agrégateurs (navigateur, filtrés sur la liste blanche et la fraîcheur)
+  - {name: Welcome to the Jungle, ats: wttj, every_minutes: 30}
+  - {name: APEC,          ats: apec, every_minutes: 30}
 
-  # Tech / scale-ups
-  - {name: Mistral AI,    ats: auto, slugs: [mistral]}          # Lever (instance EU)
-  - {name: Spendesk,      ats: auto, slugs: [spendesk]}         # Lever
-  - {name: Aircall,       ats: auto, slugs: [aircall]}          # Lever
-  - {name: PayFit,        ats: auto, slugs: [payfit]}
-  - {name: ManoMano,      ats: auto, slugs: [manomano]}
+  # Tech / scale-ups (Mistral, Spendesk, Aircall, PayFit, ManoMano : sans API publique -> via LinkedIn/WTTJ)
+  - {name: ClickHouse,    ats: auto, slugs: [clickhouse]}
   - {name: Deezer,        ats: smartrecruiters, slug: Deezer}   # sensible à la casse
   - {name: Datadog,       ats: greenhouse, slug: datadog}
   - {name: GitLab,        ats: greenhouse, slug: gitlab}

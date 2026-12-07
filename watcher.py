@@ -160,19 +160,202 @@ def page(c, ctx):
         p.close()
 
 
+# ---------- Agrégateurs (navigateur : on capte le JSON que le site charge lui-même) ----------
+def _published_age(v):
+    """ISO '2026-12-07T09:12:00Z', '2026-12-07', timestamp (s ou ms) -> âge en heures."""
+    from datetime import datetime, timezone
+    if v in (None, ""):
+        return None
+    now = datetime.now(timezone.utc)
+    try:
+        if isinstance(v, (int, float)) or str(v).isdigit():
+            ts = float(v) / (1000 if float(v) > 1e11 else 1)
+            return (now.timestamp() - ts) / 3600
+        s = str(v).replace("Z", "+00:00")
+        if re.fullmatch(r"\d{2}/\d{2}/\d{4}", s):
+            s = f"{s[6:10]}-{s[3:5]}-{s[0:2]}"
+        dt = datetime.fromisoformat(s)
+        if dt.tzinfo is None:
+            if len(s) <= 10:  # date seule : publiée aujourd'hui = fraîche
+                return 0.0 if dt.date() == now.date() else (now.date() - dt.date()).days * 24
+            dt = dt.replace(tzinfo=timezone.utc)
+        return (now - dt).total_seconds() / 3600
+    except Exception:
+        return None
+
+
+def _capture_json(ctx, url, url_part):
+    """Ouvre la page et récupère les réponses JSON dont l'URL contient url_part."""
+    p = ctx.new_page()
+    got = []
+
+    def on_resp(r):
+        if url_part in r.url:
+            try:
+                got.append(r.json())
+            except Exception:
+                pass
+    p.on("response", on_resp)
+    try:
+        p.goto(url, wait_until="domcontentloaded", timeout=60000)
+        for sel in COOKIE_BTNS:
+            try:
+                p.click(sel, timeout=1500)
+                break
+            except Exception:
+                pass
+        p.wait_for_timeout(7000)
+        if not got:
+            _debug_shot(p, url_part)
+    finally:
+        p.close()
+    return got
+
+
+def _agg_keep(c, co, age):
+    fresh = CFG.get("freshness", {})
+    if age is not None and age > fresh.get("max_age_hours", 3):
+        return False
+    return not c.get("whitelist", True) or big_company(co)
+
+
+def wttj(c, ctx):
+    from urllib.parse import quote
+    out, raw, seen_ids = [], 0, set()
+    for kw in c.get("keywords", CFG["linkedin"]["keywords"]):
+        url = ("https://www.welcometothejungle.com/fr/jobs?query=" + quote(kw) +
+               "&refinementList%5Boffices.country_code%5D%5B%5D=FR&sortBy=mostRecent")
+        for data in _capture_json(ctx, url, "algolia"):
+            for res in (data.get("results") or [data]):
+                for h in res.get("hits", []) or []:
+                    raw += 1
+                    org = h.get("organization") or {}
+                    co = org.get("name") or h.get("organization_name") or ""
+                    title = h.get("name") or h.get("title") or ""
+                    jid = h.get("reference") or h.get("objectID") or h.get("slug")
+                    if not jid or jid in seen_ids:
+                        continue
+                    age = _published_age(h.get("published_at") or h.get("published_at_timestamp"))
+                    if not _agg_keep(c, co, age):
+                        continue
+                    seen_ids.add(jid)
+                    locs = []
+                    for o in h.get("offices") or []:
+                        if isinstance(o, dict):
+                            locs.append(", ".join(x for x in [o.get("city"), o.get("state"),
+                                                              o.get("country_code") or o.get("country")] if x))
+                    loc = "; ".join(locs)
+                    if str(h.get("remote", "")).lower() in ("fulltime", "full", "fully_remote", "full_remote"):
+                        loc = (loc + " (Remote)").strip()
+                    slug, oslug = h.get("slug"), org.get("slug") or h.get("organization_slug")
+                    out.append({"id": str(jid), "title": title, "company": co, "location": loc, "age_h": age,
+                                "url": f"https://www.welcometothejungle.com/fr/companies/{oslug}/jobs/{slug}"
+                                if slug and oslug else "https://www.welcometothejungle.com/fr/jobs"})
+        time.sleep(2)
+    if raw == 0:
+        raise RuntimeError("Welcome to the Jungle : aucune donnée Algolia captée (site modifié ?)")
+    return out
+
+
+def apec(c, ctx):
+    from urllib.parse import quote
+    out, raw, seen_ids = [], 0, set()
+    for kw in c.get("keywords", CFG["linkedin"]["keywords"]):
+        url = ("https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=" + quote(kw) +
+               "&sortsType=DATE")
+        for data in _capture_json(ctx, url, "rechercheOffre"):
+            items = data.get("resultats") or data.get("results") or []
+            for h in items:
+                raw += 1
+                num = h.get("numeroOffre") or h.get("id")
+                co = h.get("nomCommercial") or h.get("nomEntreprise") or h.get("entreprise") or ""
+                title = h.get("intitule") or h.get("title") or ""
+                if not num or num in seen_ids:
+                    continue
+                age = _published_age(h.get("datePublication") or h.get("dateValidation"))
+                if not _agg_keep(c, co, age):
+                    continue
+                seen_ids.add(num)
+                loc = h.get("lieuTexte") or h.get("lieu") or ""
+                if re.search(r"t[ée]l[ée]travail (total|complet)|full", str(h.get("libelleTeletravail") or ""), re.I):
+                    loc += " (Remote)"
+                out.append({"id": str(num), "title": title, "company": co, "location": loc, "age_h": age,
+                            "url": f"https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/{num}"})
+        time.sleep(2)
+    if raw == 0:
+        raise RuntimeError("APEC : aucune donnée captée (site modifié ?)")
+    return out
+
+
 def _norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9+.&']+", " ", s).strip()
 
 
-BIG = [_norm(l) for l in (ROOT / "big_companies.txt").read_text(encoding="utf-8").splitlines()
-       if l.strip() and not l.startswith("#")]
+_lines = [l.strip() for l in (ROOT / "big_companies.txt").read_text(encoding="utf-8").splitlines()
+          if l.strip() and not l.startswith("#")]
+BIG_EXACT = {_norm(l[1:]) for l in _lines if l.startswith("=")}      # "=Free" : nom exact uniquement
+BIG = [_norm(l) for l in _lines if not l.startswith("=")]
 BIG_RX = re.compile(r"\b(" + "|".join(re.escape(b) for b in BIG) + r")\b")
+# agrégateurs / cabinets de placement : jamais considérés comme employeurs
+EXCLUDED_EMPLOYERS = re.compile(
+    r"free[- ]?work|jobgether|hays|michael page|page personnel|robert (walters|half)|randstad|adecco|"
+    r"manpower|hellowork|indeed|talent\.io|lehibou|freelancerepublik|mistertemp|crit\b|expectra|"
+    r"walters people|harvey nash|approach people", re.I)
+
+
+def big_company(name):
+    if not name or EXCLUDED_EMPLOYERS.search(name):
+        return False
+    n = _norm(name)
+    return n in BIG_EXACT or bool(BIG_RX.search(n))
+
+
+def age_hours(txt):
+    """'il y a 25 minutes', '2 hours ago', 'Republiée il y a 3 jours' -> âge en heures (None si inconnu)."""
+    t = (txt or "").lower()
+    m = re.search(r"(\d+)\s*(seconde|second|minute|min|heure|hour|h\b|jour|day|semaine|week|mois|month)", t)
+    if not m:
+        return 0.0 if re.search(r"(just now|à l.instant|maintenant)", t) else None
+    n, u = int(m.group(1)), m.group(2)
+    return n * {"seconde": 1 / 3600, "second": 1 / 3600, "minute": 1 / 60, "min": 1 / 60, "heure": 1, "hour": 1,
+                "h": 1, "jour": 24, "day": 24, "semaine": 168, "week": 168, "mois": 720, "month": 720}[u]
+
+
+def fmt_age(h):
+    if h is None:
+        return "?"
+    return f"{int(h * 60)} min" if h < 1 else (f"{h:.0f} h" if h < 48 else f"{h / 24:.0f} j")
+
+
+FULL_REMOTE = re.compile(r"full[- ]?remote|100 ?% ?(remote|t[ée]l[ée]travail|à distance)|t[ée]l[ée]travail (complet|total|int[ée]gral)|"
+                         r"fully remote|remote[- ]first|poste (à|en) distance", re.I)
+
+
+def linkedin_detail(jid):
+    """Page publique de l'offre : âge réel, republication, nombre de candidats, full remote."""
+    from bs4 import BeautifulSoup
+    r = S.get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}", timeout=40)
+    if r.status_code != 200:
+        return None
+    soup = BeautifulSoup(r.text, "html.parser")
+    posted = soup.select_one(".posted-time-ago__text")
+    appl = soup.select_one(".num-applicants__caption") or soup.select_one(".num-applicants__figure")
+    desc = soup.select_one(".show-more-less-html__markup") or soup.select_one(".description__text")
+    posted_txt = posted.get_text(" ", strip=True) if posted else ""
+    appl_txt = appl.get_text(" ", strip=True) if appl else ""
+    nums = re.findall(r"\d+", appl_txt.replace("\u202f", "").replace(" ", ""))
+    return {"age_h": age_hours(posted_txt),
+            "repost": bool(re.search(r"repost|republi", posted_txt, re.I)),
+            "applicants": int(nums[0]) if nums else None,
+            "applicants_txt": appl_txt,
+            "full_remote": bool(desc and FULL_REMOTE.search(desc.get_text(" ", strip=True)))}
 
 
 def linkedin(_c=None):
     from bs4 import BeautifulSoup
     cfg = CFG["linkedin"]
+    fresh = CFG.get("freshness", {"max_age_hours": 3, "max_applicants": 50, "skip_reposts": True})
     out, ids = [], set()
     # une seule recherche qui regroupe tous les mots-clés (OR) -> 1 à 2 requêtes par passage
     query = " OR ".join(f'"{k}"' for k in cfg["keywords"])
@@ -182,7 +365,7 @@ def linkedin(_c=None):
         kw = query
         for p in range(cfg.get("pages", 1)):
             url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-            params = {"keywords": kw, "location": li_loc, "f_TPR": "r7200",  # fenêtre 2h
+            params = {"keywords": kw, "location": li_loc, "f_TPR": f"r{int(fresh['max_age_hours'] * 3600)}",
                       "sortBy": "DD", "start": p * 25}
             if wt:
                 params["f_WT"] = wt
@@ -204,15 +387,33 @@ def linkedin(_c=None):
                     continue
                 jid = urn["data-entity-urn"].split(":")[-1]
                 company = co.get_text(strip=True) if co else ""
-                if jid in ids or not BIG_RX.search(_norm(company)):
+                if jid in ids or not big_company(company):
                     continue
                 ids.add(jid)
                 loc_txt = loc.get_text(strip=True) if loc else li_loc
-                if wt == "2":  # recherche filtrée "remote" par LinkedIn
-                    loc_txt += " (Remote)"
-                out.append({"id": jid, "title": t.get_text(strip=True), "company": company,
+                title = t.get_text(strip=True)
+                tm = li.select_one("time")
+                card_age = age_hours(tm.get_text(" ", strip=True)) if tm else None
+                if card_age is not None and card_age > fresh["max_age_hours"]:
+                    continue
+                if not INC.search(title) or EXC.search(title):
+                    continue
+                d = linkedin_detail(jid)  # 1 requête par offre retenue seulement
+                time.sleep(2)
+                if d:
+                    if fresh.get("skip_reposts", True) and d["repost"]:
+                        continue
+                    if d["age_h"] is not None and d["age_h"] > fresh["max_age_hours"]:
+                        continue
+                    if d["applicants"] is not None and d["applicants"] > fresh["max_applicants"]:
+                        continue
+                    if wt == "2" and d["full_remote"]:  # remote confirmé par le texte de l'offre
+                        loc_txt += " (Remote)"
+                    card_age = d["age_h"] if d["age_h"] is not None else card_age
+                out.append({"id": jid, "title": title, "company": company,
                             "url": f"https://www.linkedin.com/jobs/view/{jid}",
-                            "location": loc_txt})
+                            "location": loc_txt, "age_h": card_age,
+                            "applicants": (d or {}).get("applicants_txt") or None})
             if len(cards) < 25:
                 break
             time.sleep(4)
@@ -289,7 +490,7 @@ def relevant(j):
     return location_ok(j["location"])
 
 
-FILTER_VERSION = 2  # incrémenter quand les filtres changent : offres.csv est re-filtré une fois
+FILTER_VERSION = 3  # incrémenter quand les filtres changent : offres.csv est re-filtré une fois
 
 
 def clean_csv():
@@ -299,7 +500,17 @@ def clean_csv():
     if not out.exists():
         return "offres.csv absent"
     rows_ = list(csv.reader(out.open(encoding="utf-8")))
-    kept = [rows_[0]] + [r for r in rows_[1:] if len(r) > 3 and relevant({"title": r[2], "location": r[3]})]
+    def ok(r):
+        if len(r) < 6 or not relevant({"title": r[2], "location": r[3]}):
+            return False
+        if r[5] in ("LinkedIn", "Welcome to the Jungle", "APEC"):
+            if not big_company(r[1]):
+                return False  # agrégateurs (Free-Work...) et employeurs hors liste
+            # ancien bug : "(Remote)" ajouté sans vérification -> on ne garde que l'IDF
+            if "(Remote)" in r[3] and not IDF.search(r[3]):
+                return False
+        return True
+    kept = [rows_[0]] + [r for r in rows_[1:] if ok(r)]
     with out.open("w", newline="", encoding="utf-8") as fh:
         csv.writer(fh).writerows(kept)
     return f"offres.csv : {len(rows_) - 1} -> {len(kept) - 1} offres"
@@ -351,7 +562,8 @@ def main():
         return API[ats](slug)
 
     results = {}
-    api_cos = [c for c in CFG["companies"] if c["ats"] not in ("page", "workday")]
+    BROWSER = ("page", "workday", "wttj", "apec")
+    api_cos = [c for c in CFG["companies"] if c["ats"] not in BROWSER]
     # sources limitées en fréquence (LinkedIn, Workday : every_minutes) ; les autres toutes les 15 min
     last = state.setdefault("last_run", {})
 
@@ -363,7 +575,7 @@ def main():
         return False
 
     api_cos = [c for c in api_cos if due(c)]
-    page_cos = [c for c in CFG["companies"] if c["ats"] in ("page", "workday") and due(c)]
+    page_cos = [c for c in CFG["companies"] if c["ats"] in BROWSER and due(c)]
 
     def safe(c):
         try:
@@ -383,7 +595,7 @@ def main():
                                 viewport={"width": 1366, "height": 900})
             for c in page_cos:
                 try:
-                    fn = workday if c["ats"] == "workday" else page
+                    fn = {"workday": workday, "wttj": wttj, "apec": apec}.get(c["ats"], page)
                     results[c["name"]] = (fn(c, ctx), None)
                 except Exception as e:
                     results[c["name"]] = (None, str(e)[:200])
@@ -431,7 +643,13 @@ def main():
                 alerted.add(key)
                 rows.append([time.strftime("%Y-%m-%d %H:%M", time.gmtime()), co, j["title"],
                              j["location"] or "", j["url"], n])
-                alerts.append(f"🆕 {co} — {j['title']}\n📍 {j['location'] or '-'}  ({n})\n{j['url']}")
+                extra = ""
+                if j.get("age_h") is not None:
+                    extra += f"⏱ publiée il y a {fmt_age(j['age_h'])}"
+                if j.get("applicants"):
+                    extra += f"  👥 {j['applicants']}"
+                alerts.append(f"🆕 {co} — {j['title']}\n📍 {j['location'] or '-'}  ({n})\n"
+                              + (extra + "\n" if extra else "") + j["url"])
     state["alerted"] = sorted(alerted)[-5000:]
     names = {c["name"] for c in CFG["companies"]}  # oublie les sources retirées de la config
     for k in ("status", "fails"):

@@ -180,7 +180,8 @@ Wavestone
 Orange
 SFR
 Bouygues Telecom
-Free
+=Free
+=Free Mobile
 Iliad
 Ericsson
 Nokia
@@ -238,3 +239,130 @@ Leroy Merlin
 Adeo
 Accor
 Sodexo
+# --- Ajouts déc. 2026 : French Tech Next40/120 (promotion 2026, logiciel/fintech/insurtech) ---
+Pigment
+Electra
+Verkor
+AMI Labs
+Exotec
+Voodoo
+Vestiaire Collective
+360Learning
+EcoVadis
+Shift Technology
+Deepki
+Upsun
+Akeneo
+Alma
+Ornikar
+Akur8
+Descartes Underwriting
+Alice & Bob
+Homa Games
+Pasqal
+ChapsVision
+LegalPlace
+Wandercraft
+H Company
+Gradium
+Exotrail
+Greenly
+GitGuardian
+Planity
+Flowdesk
+Papernest
+Aqemia
+Sekoia
+Acheel
+Yespark
+Seyna
+Stockly
+Malt
+Shippeo
+Stoik
+Hublo
+Partoo
+Bigblue
+Adikteev
+HomeExchange
+Weezevent
+Ekimetrics
+Energy Pool
+Superprof
+Voltalis
+Brevo
+Equativ
+Hugging Face
+Vinted
+Younited
+Lemonway
+Payplug
+Swan
+=Sweep
+# --- Grands groupes cotés (CAC 40 / SBF 120) manquants ---
+ABB
+Teleperformance
+Eurofins
+Unibail-Rodamco-Westfield
+URW
+Rexel
+Bureau Veritas
+Amadeus
+Nexans
+Arkema
+Getlink
+Alten
+Elior
+SEB
+JCDecaux
+Bolloré
+Spie
+Klépierre
+Gecina
+Covivio
+Ipsos
+Lagardère
+M6
+Soitec
+STMicroelectronics
+OPmobility
+Casino
+Murex
+Thales Digital Identity
+# --- Tech / SaaS internationales avec bureaux à Paris ---
+ClickHouse
+Shopify
+Zendesk
+HubSpot
+Elastic
+Confluent
+Cloudflare
+Okta
+Twilio
+Dropbox
+Figma
+Notion
+Miro
+Canva
+Docusign
+Palantir
+Samsung
+Sony
+Expedia
+Uber Eats
+Deliveroo
+Revolut Business
+Wise
+Adyen
+Klarna
+Booking Holdings
+Philips
+Honeywell
+Procter & Gamble
+Unilever
+Nestlé
+PepsiCo
+Estée Lauder
+Richemont
+Coca-Cola
+Mars
